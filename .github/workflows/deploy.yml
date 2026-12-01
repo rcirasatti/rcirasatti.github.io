@@ -15,10 +15,41 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Translates new English texts. If it fails, the site still deploys and shows them in English.
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.save.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/translate.mjs
+      # a push made with the workflow token does not start another run
+      - id: save
+        run: |
+          git add src/data/translations.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Translate new texts'
+            # rejected only if main moved on; that newer push has its own run
+            git push origin HEAD:main || git reset --hard "$GITHUB_SHA"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
   build:
+    needs: translate
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.translate.outputs.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -31,6 +62,8 @@ jobs:
 
   deploy:
     needs: build
+    # without this, a failed translation would also skip the deploy
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

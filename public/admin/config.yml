@@ -58,6 +58,22 @@ collections:
   - name: site
     label: Halaman situs
     files:
+      - name: translations
+        label: Terjemahan otomatis
+        file: src/data/translations.json
+        editor: { preview: false }
+        fields:
+          - name: items
+            label: Terjemahan
+            label_singular: Teks
+            widget: list
+            required: false
+            collapsed: true
+            summary: '{{fields.id}}'
+            hint: 'Terisi sendiri setelah kamu menyimpan perubahan, terbaru paling atas. Perbaiki kolom Indonesia kalau kurang pas.'
+            fields:
+              - { name: en, label: Inggris, widget: text, hint: 'Jangan diubah. Teks ini dipakai untuk mencocokkan terjemahan.' }
+              - { name: id, label: Indonesia, widget: text }
       - name: profile
         label: Profil dan kontak
         file: src/data/site/profile.json
