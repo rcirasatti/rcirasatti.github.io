@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found | Rucirasatti Nariswana</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #16245c; color: #fff; font: 500 18px/1.5 'Plus Jakarta Sans', system-ui, sans-serif; }
+      main { position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; min-height: 100svh; padding: 40px max(20px, 8vw); overflow: hidden; }
+      svg { position: absolute; inset: 0; width: 100%; height: 100%; color: #f7bd3b; }
+      svg + div { position: relative; max-width: 34rem; }
+      h1 { margin: 0 0 20px; font: 400 clamp(3rem, 11vw, 7rem)/0.9 Caprasimo, Georgia, serif; letter-spacing: -0.02em; }
+      p { margin: 0 0 6px; }
+      a { display: inline-block; margin-top: 24px; padding: 13px 24px; background: #f7bd3b; color: #16245c; font-weight: 700; text-decoration: none; }
+      a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+      @media (max-width: 760px) { main { justify-content: flex-start; padding-top: 72px; } main > svg { top: auto; bottom: 0; height: calc(100% - 440px); } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <svg aria-hidden="true">
+        <defs>
+          <pattern id="kawung" width="54" height="54" patternUnits="userSpaceOnUse">
+            <g fill="none" stroke="currentColor" stroke-width="1.2" transform="scale(1.125)">
+              <ellipse cx="24" cy="11" rx="7" ry="12" transform="rotate(45 24 24)" />
+              <ellipse cx="24" cy="11" rx="7" ry="12" transform="rotate(135 24 24)" />
+              <ellipse cx="24" cy="11" rx="7" ry="12" transform="rotate(225 24 24)" />
+              <ellipse cx="24" cy="11" rx="7" ry="12" transform="rotate(315 24 24)" />
+              <circle cx="24" cy="24" r="2" />
+            </g>
+          </pattern>
+          <!-- a torn piece of cloth in the lower right corner -->
+          <mask id="torn">
+            <svg viewBox="0 0 1000 600" preserveAspectRatio="xMaxYMax slice" width="100%" height="100%">
+              <path fill="#fff" d="M1000 130L930 200 960 260 840 330 880 400 760 440 790 500 660 530 690 600H1000z" />
+            </svg>
+          </mask>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#kawung)" mask="url(#torn)" />
+      </svg>
+      <div>
+        <h1>This thread leads nowhere</h1>
+        <p>Page not found. The link may be old or mistyped.</p>
+        <p lang="id">Halaman tidak ditemukan. Tautannya mungkin lama atau salah ketik.</p>
+        <a href="/">Back to the portfolio</a>
+      </div>
+    </main>
+  </body>
+</html>

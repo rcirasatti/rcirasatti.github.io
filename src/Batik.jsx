@@ -1,4 +1,4 @@
-import { useId, useState } from 'react';
+import { useId, useSyncExternalStore } from 'react';
 import { batikSeed } from './data/content';
 
 // The seed nudges scale and angle, so the cloth is tied to a name.
@@ -76,12 +76,14 @@ function prefersReducedMotion() {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
+const noSubscription = () => () => {};
+
 // Decorative cloth: an SVG pattern that fills whatever box it is given.
 // `rowHeight` sizes the tile so one full row of the motif fits a strip of that height.
 // `drift` slides the cloth slowly sideways.
-export default function Batik({ motif, className, rowHeight, drift }) {
+export default function Batik({ motif, className, rowHeight, drift, maskId }) {
   const id = useId();
-  const [still] = useState(prefersReducedMotion);
+  const still = useSyncExternalStore(noSubscription, prefersReducedMotion, () => true);
   const { width, height, turn, Tile } = TILES[motif];
   const size = rowHeight ? rowHeight / height : scale;
 
@@ -112,7 +114,12 @@ export default function Batik({ motif, className, rowHeight, drift }) {
           </g>
         </pattern>
       </defs>
-      <rect width="100%" height="100%" fill={`url(#${id})`} />
+      <rect
+        width="100%"
+        height="100%"
+        fill={`url(#${id})`}
+        mask={maskId ? `url(#${maskId})` : undefined}
+      />
     </svg>
   );
 }

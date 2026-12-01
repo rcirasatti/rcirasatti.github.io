@@ -50,7 +50,7 @@ collections:
           - { name: src, label: File gambar, widget: image, hint: 'Upload gambar baru atau pilih yang sudah ada.' }
           - { name: alt, label: Deskripsi gambar, widget: string, hint: 'Satu kalimat yang menjelaskan isi gambar, untuk pembaca layar.' }
           - { name: caption, label: Keterangan, widget: string, required: false, hint: 'Tampil di bawah gambar. Boleh kosong.' }
-      - { name: thumbnail, label: Gambar sampul, widget: image, required: false, hint: 'Hanya untuk tampilan grid di admin ini, tidak tampil di situs. Pakai gambar yang sama dengan gambar pertama di atas.' }
+      - { name: thumbnail, label: Gambar sampul, widget: image, required: false, hint: 'Tampil di kartu tumpukan project dan di grid admin ini. Paling pas 1100x603. Kosong: kartu memakai motif batik.' }
       - { name: points, label: Poin penting, widget: list, required: false, hint: 'Hasil atau fitur utama, satu poin per baris. Boleh kosong.', field: { name: point, label: Poin, widget: string } }
       - { name: featured, label: Tampilkan di bagian utama, widget: boolean, default: false, hint: 'Hidup: project muncul langsung. Mati: hanya muncul setelah klik Show all.' }
       - { name: order, label: Urutan, widget: number, value_type: int, min: 0, default: 0, hint: 'Angka kecil tampil lebih dulu. Project baru bernilai 0, jadi muncul paling atas.' }
@@ -81,11 +81,11 @@ collections:
             label: Angka ringkas
             widget: list
             summary: '{{fields.value}} {{fields.label}}'
-            hint: 'Kotak angka di samping bagian Tentang. Contoh: 3.91 dan GPA out of 4.00.'
+            hint: 'Angka besar di bawah bagian Tentang. Contoh: 3.91 dan GPA out of 4.00.'
             fields:
               - { name: value, label: Angka, widget: string }
               - { name: label, label: Keterangan, widget: string }
-          - { name: coreStack, label: Teknologi utama, widget: list, hint: 'Daftar teknologi yang tampil sebagai tag di bagian Tentang.', field: { name: tech, label: Teknologi, widget: string } }
+          - { name: coreStack, label: Teknologi utama, widget: list, hint: 'Tampil sebagai kain perca berlogo di bagian Tentang. Paling rapi 6 sampai 9 item. Yang belum punya logo memakai motif kawung.', field: { name: tech, label: Teknologi, widget: string } }
       - name: experience
         label: Pengalaman
         file: src/data/site/experience.json

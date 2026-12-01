@@ -272,7 +272,7 @@
 
   CMS.registerPreviewStyle('/admin/site.css');
   CMS.registerPreviewStyle(
-    'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap'
+    'https://fonts.googleapis.com/css2?family=Caprasimo&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap'
   );
   CMS.registerPreviewTemplate('projects', Preview);
   CMS.registerPreviewTemplate('profile', ProfilePreview);

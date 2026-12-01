@@ -9,6 +9,7 @@
       name="description"
       content="Portfolio of Rucirasatti Nariswana, a web developer and data analyst in Semarang, Indonesia. Laravel and React web systems, machine learning projects, and published research."
     />
+    <link rel="canonical" href="https://rcirasatti.github.io/" />
     <meta name="author" content="Rucirasatti Nariswana" />
     <meta property="og:title" content="Rucirasatti Nariswana | Web Developer & Data Analyst" />
     <meta
@@ -19,11 +20,24 @@
     <meta property="og:url" content="https://rcirasatti.github.io/" />
     <meta property="og:image" content="https://rcirasatti.github.io/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#f3e8d3" />
+    <script>
+      // set the theme before the first paint
+      (function () {
+        var theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+    <meta name="theme-color" content="#16245c" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <script type="application/ld+json">
@@ -42,7 +56,7 @@
   </head>
   <body>
     <div id="root"></div>
-    <noscript>This portfolio needs JavaScript. You can reach me at rcirasatti@gmail.com.</noscript>
+    <noscript>Project details and filters need JavaScript. You can reach me at rcirasatti@gmail.com.</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

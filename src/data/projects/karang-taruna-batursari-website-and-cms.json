@@ -5,7 +5,7 @@
   "year": "2025",
   "context": "CV. OmahIoT internship",
   "role": "Co-developer, team of two",
-  "status": "Live",
+  "status": "Completed",
   "featured": true,
   "images": [
     {
@@ -21,11 +21,6 @@
     "MySQL"
   ],
   "links": [
-    {
-      "type": "live",
-      "label": "karangtarunabatursari.com",
-      "href": "https://karangtarunabatursari.com"
-    },
     {
       "type": "code",
       "label": "Source code",
