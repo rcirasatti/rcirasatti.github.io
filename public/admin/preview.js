@@ -321,7 +321,9 @@
     cvSources =
       cvSources ||
       Promise.all([
-        import('/admin/cv-render.mjs'),
+        // a fresh copy each time the admin opens: GitHub Pages lets browsers keep files for 10 minutes,
+        // and an old layout next to a new preview.js breaks the preview right after a deploy
+        import('/admin/cv-render.mjs?v=' + Date.now()),
         fetch('/cv/cv-data.json', { cache: 'no-store' }).then(function (response) {
           if (!response.ok) throw new Error('HTTP ' + response.status);
           return response.json();

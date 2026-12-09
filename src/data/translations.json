@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "en": "**Certifications:** [MikroTik Certified Network Associate](https://drive.google.com/file/d/1Nq_jNz7ZUkahh52mZnpp4w7SLQ5dt55D/view) (MTCNA, 2026) | [Oracle Academy Database Design](https://drive.google.com/file/d/1nHf3pKQ9o07jwMbqhF0skJEmhfjkzPDX/view) (2023) | Dicoding: [Applied Machine Learning](https://www.dicoding.com/certificates/GRX536RVKZ0M), [Data Analysis with Python](https://www.dicoding.com/certificates/MRZMNWNY3PYQ), [Cloud & Gen AI on AWS](https://www.dicoding.com/certificates/4EXG1GQ4DPRL) (2026)",
+      "id": "**Sertifikat:** [MikroTik Certified Network Associate](https://drive.google.com/file/d/1Nq_jNz7ZUkahh52mZnpp4w7SLQ5dt55D/view) (MTCNA, 2026) | [Oracle Academy Database Design](https://drive.google.com/file/d/1nHf3pKQ9o07jwMbqhF0skJEmhfjkzPDX/view) (2023) | Dicoding: [Machine Learning Terapan](https://www.dicoding.com/certificates/GRX536RVKZ0M), [Belajar Analisis Data dengan Python](https://www.dicoding.com/certificates/MRZMNWNY3PYQ), [Belajar Dasar Cloud dan Gen AI di AWS](https://www.dicoding.com/certificates/4EXG1GQ4DPRL) (2026)"
+    },
+    {
+      "en": "**Language:** [TOEFL 590](https://drive.google.com/file/d/1kUZ2-xPA8gKsIzV8EKctZ2trrpp2ipJd/view) (2025) | [TOEIC Listening & Reading 505](https://drive.google.com/file/d/1vpP9RmiBa9V4S8oOtCNAWE9CLTp6gjPL/view) (2025)",
+      "id": "**Bahasa:** [TOEFL 590](https://drive.google.com/file/d/1kUZ2-xPA8gKsIzV8EKctZ2trrpp2ipJd/view) (2025) | [TOEIC Listening & Reading 505](https://drive.google.com/file/d/1vpP9RmiBa9V4S8oOtCNAWE9CLTp6gjPL/view) (2025)"
+    },
+    {
       "en": "Built a microcredential course platform (Laravel): registration, checkout, progress dashboard, and publicly verifiable certificates.",
       "id": "Membangun platform microcredential (Laravel): pendaftaran, pembayaran, dashboard progres, dan sertifikat terverifikasi."
     },
@@ -22,27 +30,27 @@
     },
     {
       "en": "Processed courier shipment datasets and developed a model to predict delivery time (about 98.6% of predictions within 1 day); cleaned field and cost data for FTTH route optimization.",
-      "id": "Mengolah dataset pengiriman kurir dan mengembangkan model prediksi waktu antar (sekitar 98,6% prediksi meleset paling lama 1 hari); membersihkan data lapangan dan RAB untuk optimasi rute FTTH."
+      "id": "Mengolah data pengiriman kurir dan mengembangkan model prediksi waktu antar (sekitar 98,6% prediksi memiliki selisih paling lama 1 hari); membersihkan data lapangan dan RAB untuk optimasi rute FTTH."
     },
     {
       "en": "Guided a class of about 20 learners through 16 weekly consultation sessions (4.90/5.00 satisfaction) and assisted 14 instructor-led training sessions (4.64/5.00); program graduation rate 88%.",
-      "id": "Membimbing satu kelas berisi sekitar 20 peserta dalam 16 sesi konsultasi mingguan (kepuasan 4,90/5,00) dan mendampingi 14 sesi pelatihan yang dipandu instruktur (4,64/5,00); tingkat kelulusan program 88%."
+      "id": "Membimbing satu kelas yang terdiri atas sekitar 20 peserta dalam 16 sesi konsultasi mingguan (kepuasan 4,90/5,00) dan mendampingi 14 sesi pelatihan yang dipandu instruktur (4,64/5,00); tingkat kelulusan program 88%."
     },
     {
       "en": "Built the first OmahIoT company profile website (React, Vite) and its Laravel CMS; co-built the Karang Taruna Batursari website and CMS.",
-      "id": "Membangun website profil perusahaan OmahIoT yang pertama (React, Vite) beserta CMS Laravel-nya; ikut membangun website dan CMS Karang Taruna Batursari."
+      "id": "Membangun website profil perusahaan OmahIoT yang pertama (React, Vite) beserta CMS Laravel-nya; turut membangun website dan CMS Karang Taruna Batursari."
     },
     {
       "en": "Capstone GrowSmart (team project): built the machine learning component, training a neural network that classifies child stunting risk (98.75% accuracy).",
-      "id": "Capstone GrowSmart (proyek tim): membangun komponen machine learning, melatih neural network untuk klasifikasi risiko stunting anak (akurasi 98,75%)."
+      "id": "Capstone GrowSmart (proyek tim): membangun komponen machine learning dan melatih neural network untuk klasifikasi risiko stunting anak (akurasi 98,75%)."
     },
     {
       "en": "Built CRUD applications with CodeIgniter 3 (MVC) and Knockout.js (MVVM) on MySQL; converted Photoshop and Figma designs into responsive Bootstrap pages.",
-      "id": "Membangun aplikasi CRUD dengan CodeIgniter 3 (MVC) dan Knockout.js (MVVM) di atas MySQL; mengubah desain Photoshop dan Figma menjadi halaman Bootstrap yang responsif."
+      "id": "Membangun aplikasi CRUD dengan CodeIgniter 3 (MVC) dan Knockout.js (MVVM) berbasis MySQL; mengubah desain Photoshop dan Figma menjadi halaman Bootstrap yang responsif."
     },
     {
       "en": "**[Thesis, Intelligent Cost Estimation for ERP](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) (2026):** built an Owner Estimate Cost (OEC) estimation feature for a project-management ERP. Compared 7 algorithms (Linear Regression, SVR, Ridge, Random Forest, XGBoost, ANN, Moving Average) on 110 real transactions, ranked by Borda Count. Segmented Linear Regression was selected (R-squared 0.77, MAPE 10.7%) and integrated into Laravel with 112 ms inference latency.",
-      "id": "**[Skripsi, Intelligent Cost Estimation untuk ERP](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) (2026):** membangun fitur estimasi Owner Estimate Cost (OEC) untuk ERP manajemen proyek. Membandingkan 7 algoritma (Linear Regression, SVR, Ridge, Random Forest, XGBoost, ANN, Moving Average) pada 110 transaksi nyata, diperingkat dengan Borda Count. Segmented Linear Regression terpilih (R² 0,77, MAPE 10,7%) dan diintegrasikan ke Laravel dengan latensi inferensi 112 ms."
+      "id": "**[Skripsi, Intelligent Cost Estimation untuk ERP](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) (2026):** membangun fitur estimasi Owner Estimate Cost (OEC) untuk ERP manajemen proyek. Membandingkan 7 algoritma (Linear Regression, SVR, Ridge, Random Forest, XGBoost, ANN, Moving Average) pada 110 transaksi nyata dan diurutkan dengan metode Borda Count. Segmented Linear Regression terpilih (R² 0,77, MAPE 10,7%) dan diintegrasikan ke Laravel dengan latensi inferensi 112 ms."
     },
     {
       "en": "[\"Smart Water Quality Monitoring with IoT and AI: An XGBoost Approach to Household Water Suitability,\"](https://idm.or.id/JSCR/index.php/JSCR/article/view/753) Journal of Scientech Research and Development, Vol. 6 No. 2 (2025)",
@@ -69,14 +77,6 @@
       "id": "Git, GitHub, Postman, MikroTik (MTCNA), data IoT, desain database"
     },
     {
-      "en": "**Certifications:** MikroTik Certified Network Associate (MTCNA, 2026) | Oracle Academy Database Design (2023) | Dicoding: Applied Machine Learning, Data Analysis with Python, Cloud & Gen AI on AWS (2026)",
-      "id": "**Sertifikat:** MikroTik Certified Network Associate (MTCNA, 2026) | Oracle Academy Database Design (2023) | Dicoding: Machine Learning Terapan, Belajar Analisis Data dengan Python, Belajar Dasar Cloud dan Gen AI di AWS (2026)"
-    },
-    {
-      "en": "**Language:** TOEFL 590 (2025) | TOEIC Listening & Reading 505 (2025)",
-      "id": "**Bahasa:** TOEFL 590 (2025) | TOEIC Listening & Reading 505 (2025)"
-    },
-    {
       "en": "Web, Backend & Mobile",
       "id": "Web, Backend & Mobile"
     },
@@ -90,7 +90,7 @@
     },
     {
       "en": "A content management system for company profile websites.",
-      "id": "Sistem manajemen konten untuk situs web profil perusahaan."
+      "id": "Sistem manajemen konten untuk website profil perusahaan."
     },
     {
       "en": "Manages the hero, portfolio, projects, and clients of a company profile.",
@@ -182,7 +182,7 @@
     },
     {
       "en": "Built CRUD applications with CodeIgniter 3 and Knockout.js on MySQL; converted Photoshop and Figma designs into responsive Bootstrap pages.",
-      "id": "Membangun aplikasi CRUD dengan CodeIgniter 3 dan Knockout.js di atas MySQL; mengubah desain Photoshop dan Figma menjadi halaman Bootstrap yang responsif."
+      "id": "Membangun aplikasi CRUD dengan CodeIgniter 3 dan Knockout.js berbasis MySQL; mengubah desain Photoshop dan Figma menjadi halaman Bootstrap yang responsif."
     },
     {
       "en": "Politeknik Negeri Semarang Central Portal & CMS ([polines.ac.id](https://polines.ac.id))",
@@ -202,7 +202,7 @@
     },
     {
       "en": "Lead developer of each department's public website: study programs, staff profiles, facilities, news, and agenda, synced automatically to the central portal.",
-      "id": "Pengembang utama website publik tiap jurusan: program studi, profil dosen, fasilitas, berita, dan agenda, tersinkron otomatis ke portal utama."
+      "id": "Pengembang utama website publik setiap jurusan: program studi, profil dosen, fasilitas, berita, dan agenda, tersinkronisasi otomatis ke portal utama."
     },
     {
       "en": "[ICT Unit](https://tik.polines.ac.id), Career & Entrepreneurship Unit, and [Academic Affairs](https://akademik.polines.ac.id) Websites",
@@ -210,7 +210,7 @@
     },
     {
       "en": "Built bilingual (ID/EN) portals with a publication CMS; the ICT Unit site became the template for the other units.",
-      "id": "Membangun portal dwibahasa (Indonesia/Inggris) dengan CMS publikasi; website Unit TIK menjadi template untuk unit lainnya."
+      "id": "Membangun portal dwibahasa (Indonesia/Inggris) dengan CMS publikasi; website Unit TIK menjadi template bagi unit lainnya."
     },
     {
       "en": "SPMB Admissions Website",
@@ -226,7 +226,7 @@
     },
     {
       "en": "Course registration and checkout, learner progress dashboard, and certificates with public verification.",
-      "id": "Pendaftaran dan pembayaran kursus, dashboard progres peserta, dan sertifikat dengan verifikasi publik."
+      "id": "Pendaftaran dan pembayaran kursus, dashboard progres belajar peserta, dan sertifikat dengan verifikasi publik."
     },
     {
       "en": "[ORARI Application System](https://rcirasatti.github.io/orari-ascend/)",
@@ -242,11 +242,11 @@
     },
     {
       "en": "Compared LSTM, hybrid, and Random Forest models on shipment data; about 98.6% of predictions within 1 day; route recommendation with NSGA-II.",
-      "id": "Membandingkan model LSTM, hybrid, dan Random Forest pada data pengiriman; sekitar 98,6% prediksi meleset paling lama 1 hari; rekomendasi rute dengan NSGA-II."
+      "id": "Membandingkan model LSTM, hybrid, dan Random Forest pada data pengiriman; sekitar 98,6% prediksi memiliki selisih paling lama 1 hari; rekomendasi rute dengan NSGA-II."
     },
     {
       "en": "Cleaned field and cost data for FTTH fiber route optimization.",
-      "id": "Membersihkan data lapangan dan RAB untuk optimasi jalur kabel fiber FTTH."
+      "id": "Membersihkan data lapangan dan RAB untuk optimasi jalur kabel fiber optik FTTH."
     },
     {
       "en": "[OmahIoT Project Management ERP](https://github.com/rcirasatti/ERP-PM)",
@@ -274,7 +274,7 @@
     },
     {
       "en": "[Polines Website Redesign Prototype](https://rcirasatti.github.io/polines-elevate/)",
-      "id": "[Prototipe Redesain Website Polines](https://rcirasatti.github.io/polines-elevate/)"
+      "id": "[Prototipe Desain Ulang Website Polines](https://rcirasatti.github.io/polines-elevate/)"
     },
     {
       "en": "Prototype of the new polines.ac.id with a sitemap and style guide.",
@@ -286,7 +286,7 @@
     },
     {
       "en": "Offline-ready practice app with 271 questions across 5 subjects (Mathematics, Chemistry, Biology, English, Indonesian), including HOTS packages, organized by chapter.",
-      "id": "Aplikasi latihan soal yang bisa dipakai offline, berisi 271 soal dari 5 mata pelajaran (Matematika, Kimia, Biologi, Bahasa Inggris, Bahasa Indonesia), termasuk paket HOTS, disusun per bab."
+      "id": "Aplikasi latihan soal yang dapat digunakan secara offline, berisi 271 soal dari 5 mata pelajaran (Matematika, Kimia, Biologi, Bahasa Inggris, Bahasa Indonesia), termasuk paket HOTS, disusun per bab."
     },
     {
       "en": "[Fashion Product ETL Pipeline](https://github.com/rcirasatti/ETL-Pipeline-Fashion-Product)",
@@ -294,7 +294,7 @@
     },
     {
       "en": "Scrapes product data, cleans it, converts prices to IDR, and loads the results into CSV, PostgreSQL, and Google Sheets; covered by unit tests.",
-      "id": "Mengambil data produk dari web, membersihkan data dan mengonversi harga ke Rupiah, lalu menyimpan ke CSV, PostgreSQL, dan Google Sheets; dilengkapi unit test."
+      "id": "Mengambil data produk dari website, membersihkan data, mengonversi harga ke rupiah, lalu menyimpannya ke CSV, PostgreSQL, dan Google Sheets; dilengkapi unit test."
     },
     {
       "en": "Machine Learning Projects",
@@ -322,7 +322,7 @@
     },
     {
       "en": "CMS for company profiles: hero, portfolio, projects, clients, and activity logs.",
-      "id": "CMS untuk website profil perusahaan: hero, portofolio, proyek, klien, dan log aktivitas."
+      "id": "CMS untuk website profil perusahaan: hero section, portofolio, proyek, klien, dan riwayat aktivitas."
     },
     {
       "en": "[Population Information System (team project)](https://github.com/rcirasatti/pbl-sistem-penduduk)",
@@ -330,7 +330,7 @@
     },
     {
       "en": "Campus project-based learning app for managing resident data.",
-      "id": "Aplikasi project-based learning kampus untuk mengelola data penduduk."
+      "id": "Aplikasi hasil project-based learning (PjBL) di kampus untuk mengelola data penduduk."
     },
     {
       "en": "Personal finance mobile app for recording income and expenses.",
@@ -358,7 +358,7 @@
     },
     {
       "en": "API-based content sync between websites, web scraping, bilingual websites",
-      "id": "sinkronisasi konten antar-website lewat API, web scraping, website dwibahasa"
+      "id": "sinkronisasi konten antar-website melalui API, web scraping, website dwibahasa"
     },
     {
       "en": "Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Matplotlib, Seaborn, Streamlit, ETL, EDA, time-series analysis",
@@ -434,7 +434,7 @@
     },
     {
       "en": "Final project: [Official Travel Request System](https://github.com/rcirasatti/SPPD) (CodeIgniter 3, MySQL) covering request, approval, letter issuance, and reporting with 3 user roles.",
-      "id": "Tugas akhir: [Sistem Surat Permohonan Perjalanan Dinas (SPPD)](https://github.com/rcirasatti/SPPD) dengan CodeIgniter 3 dan MySQL, meliputi pengajuan, persetujuan, penerbitan surat, dan laporan dengan 3 level pengguna."
+      "id": "Tugas akhir: [Sistem Surat Permohonan Perjalanan Dinas (SPPD)](https://github.com/rcirasatti/SPPD) dengan CodeIgniter 3 dan MySQL, meliputi pengajuan, persetujuan, penerbitan surat, dan laporan dengan 3 peran pengguna."
     },
     {
       "en": "BEM Polines (Student Executive Board)",

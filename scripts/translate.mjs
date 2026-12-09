@@ -77,6 +77,38 @@ async function request(text) {
   return result;
 }
 
+// Technical terms stay in English in the Indonesian texts (the user's choice): when the source uses the
+// English term and the service rendered it in Indonesian, the English term is put back.
+const TERMS = [
+  ['website', /situs (web|website)/gi],
+  ['dashboard', /dasbor/gi],
+  ['outlier', /pencilan/gi],
+  ['database', /basis data/gi],
+  ['template', /templat\b/gi],
+  ['supplier', /pemasok/gi],
+  ['offline', /luring/gi],
+  ['online', /daring/gi],
+  ['mobile', /seluler/gi],
+  ['unit test', /(pengujian|tes|uji) unit/gi],
+  ['sitemap', /peta situs/gi],
+  ['dataset', /kumpulan data/gi],
+  ['framework', /kerangka( kerja)?/gi],
+  ['deploy', /penyebaran|penerapan/gi],
+  ['frontend', /ujung depan/gi],
+  ['backend', /ujung belakang/gi],
+];
+
+function keepTerms(en, id) {
+  let result = id;
+  for (const [term, indonesian] of TERMS) {
+    if (!en.toLowerCase().includes(term)) continue;
+    result = result.replace(indonesian, (found) =>
+      found[0] === found[0].toUpperCase() ? term[0].toUpperCase() + term.slice(1) : term,
+    );
+  }
+  return result;
+}
+
 const manual = read('src/data/id.json');
 const items = read(FILE).items || [];
 const known = new Set([...Object.keys(manual), ...items.map((item) => item.en)]);
@@ -92,7 +124,7 @@ for (const en of texts.filter((text) => !known.has(text))) {
   try {
     const parts = [];
     for (const part of split(en)) parts.push(await request(part));
-    added.push({ en, id: parts.join(' ') });
+    added.push({ en, id: keepTerms(en, parts.join(' ')) });
   } catch (error) {
     console.log(`::warning::Left in English (${error.message}): ${en.replace(/\s+/g, ' ')}`);
     if (error.quota) break;
