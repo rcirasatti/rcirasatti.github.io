@@ -308,6 +308,105 @@
       );
     },
   });
+  // Preview of the CV menu: the CV as the last deploy assembled it (/cv/cv-data.json), with what is
+  // being typed here laid over it. Drawn by the same scripts/cv-render.mjs that prints the PDFs.
+  var CV_VIEWS = [
+    ['full', 'en', 'Lengkap · EN'],
+    ['full', 'id', 'Lengkap · ID'],
+    ['short', 'en', 'Ringkas · EN'],
+    ['short', 'id', 'Ringkas · ID'],
+  ];
+  var cvSources = null;
+  function loadCv() {
+    cvSources =
+      cvSources ||
+      Promise.all([
+        import('/admin/cv-render.mjs'),
+        fetch('/cv/cv-data.json', { cache: 'no-store' }).then(function (response) {
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          return response.json();
+        }),
+      ]);
+    return cvSources;
+  }
+
+  // The edits in this menu, laid over the assembled CV. Indonesian shows the text as typed until the next deploy translates it.
+  function withEdits(base, edits, variant, lang) {
+    var data = JSON.parse(JSON.stringify(base));
+    var shows = function (item) {
+      var show = (item.cv && item.cv.show) || 'full';
+      return variant === 'short' ? show === 'both' : show !== 'none';
+    };
+    var cut = function (points) {
+      points = (points || []).filter(Boolean);
+      return variant === 'short' ? points.slice(0, 1) : points;
+    };
+    if (lang === 'en' && edits.summary) data.summary = edits.summary;
+    if (edits.phone && data.contact[1] && !data.contact[1].href) data.contact[1] = { text: edits.phone };
+    if (lang === 'en' && edits.skills) data.skills = edits.skills;
+    if (lang === 'en' && edits.organizations) {
+      data.organizations = edits.organizations.filter(shows).map(function (org) {
+        return { org: org.org, role: org.role, location: org.location || '', dates: org.dates, points: cut(org.points) };
+      });
+    }
+    return data;
+  }
+
+  var CvPreview = createClass({
+    getInitialState: function () {
+      return { view: 0, render: null, data: null, error: null };
+    },
+    componentDidMount: function () {
+      var self = this;
+      loadCv().then(
+        function (loaded) {
+          self.setState({ render: loaded[0], data: loaded[1] });
+        },
+        function (error) {
+          self.setState({ error: String(error) });
+        }
+      );
+    },
+    render: function () {
+      var self = this;
+      var view = CV_VIEWS[this.state.view];
+      var bar = h(
+        'div',
+        { style: { display: 'flex', gap: '6px', justifyContent: 'center', margin: '12px 0', fontFamily: 'Arial, sans-serif' } },
+        CV_VIEWS.map(function (item, i) {
+          var active = i === self.state.view;
+          return h(
+            'button',
+            {
+              key: i,
+              type: 'button',
+              onClick: function () {
+                self.setState({ view: i });
+              },
+              style: { padding: '6px 12px', borderRadius: '6px', border: '1px solid #3a69c7', cursor: 'pointer', background: active ? '#3a69c7' : '#fff', color: active ? '#fff' : '#3a69c7', fontWeight: 600 },
+            },
+            item[2]
+          );
+        })
+      );
+      if (this.state.error) return h('div', null, bar, h('p', { style: { textAlign: 'center' } }, 'Pratinjau belum tersedia (' + this.state.error + '). Muncul setelah deploy pertama selesai.'));
+      if (!this.state.render) return h('div', null, bar, h('p', { style: { textAlign: 'center' } }, 'Memuat CV…'));
+      var edits = this.props.entry.get('data');
+      edits = edits && edits.toJS ? edits.toJS() : {};
+      var data = withEdits(this.state.data[view[1]][view[0]], edits, view[0], view[1]);
+      return h(
+        'div',
+        { style: { background: '#e9ebef', paddingBottom: '16px' } },
+        bar,
+        h('style', null, this.state.render.css + '.cv-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:9mm 13mm;box-shadow:0 1px 6px rgba(0,0,0,.25)}'),
+        h('div', { className: 'cv cv-sheet', dangerouslySetInnerHTML: { __html: this.state.render.body(data, view[1]) } }),
+        h('p', { style: { textAlign: 'center', color: '#666', fontFamily: 'Arial, sans-serif', fontSize: '12px' } },
+          'Perubahan di menu lain (Project, Pengalaman, dan lainnya) muncul di sini setelah disimpan dan deploy selesai. Pemenggalan halaman lihat di PDF.')
+      );
+    },
+  });
+  CMS.registerPreviewTemplate('cv_settings', CvPreview);
+
   CMS.registerWidget('cv-downloads', CvDownloads, function () {
     return null;
   });

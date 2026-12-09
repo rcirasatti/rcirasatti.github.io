@@ -232,7 +232,6 @@ collections:
       - name: cv_settings
         label: Isi khusus CV
         file: src/data/cv/cv.json
-        editor: { preview: false }
         fields:
           # buttons only (public/admin/preview.js); nothing is stored
           - { name: downloads, label: Unduh CV, widget: cv-downloads, required: false }

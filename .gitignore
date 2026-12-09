@@ -25,3 +25,4 @@ cv-output
 *.sw?
 .wrangler
 public/admin/site.css
+public/admin/cv-render.mjs

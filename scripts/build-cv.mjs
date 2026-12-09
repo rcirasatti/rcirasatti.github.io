@@ -40,6 +40,12 @@ const browser = findBrowser();
 const work = mkdtempSync(join(tmpdir(), 'cv-'));
 mkdirSync(OUT, { recursive: true });
 
+// The assembled CV for the preview in the CMS menu "CV (PDF)" (public/admin/preview.js).
+writeFileSync(join(OUT, 'cv-data.json'), JSON.stringify({
+  en: { full: cvData('full', 'en'), short: cvData('short', 'en') },
+  id: { full: cvData('full', 'id'), short: cvData('short', 'id') },
+}));
+
 try {
   for (const { variant, lang, pdf } of FILES) {
     const html = join(work, `cv-${variant}-${lang}.html`);
