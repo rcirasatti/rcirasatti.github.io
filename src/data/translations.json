@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "en": "A content management system for company profile websites.",
+      "id": "Sistem manajemen konten untuk situs web profil perusahaan."
+    },
+    {
+      "en": "Manages the hero, portfolio, projects, and clients of a company profile.",
+      "id": "Mengelola hero, portofolio, proyek, dan klien dari profil perusahaan."
+    },
+    {
+      "en": "Activity logs for every change.",
+      "id": "Log aktivitas untuk setiap perubahan."
+    },
+    {
+      "en": "Offline-ready practice app for the Indonesian high school academic test (TKA), organized by subject and chapter.",
+      "id": "Aplikasi latihan yang dapat digunakan secara offline untuk ujian akademik SMA di Indonesia (TKA), diatur berdasarkan mata pelajaran dan bab."
+    },
+    {
+      "en": "271 questions across Mathematics, Chemistry, Biology, English, and Indonesian.",
+      "id": "271 soal dari Matematika, Kimia, Biologi, Bahasa Inggris, dan Bahasa Indonesia."
+    },
+    {
+      "en": "HOTS question packages, organized by chapter.",
+      "id": "Paket soal HOTS, diatur berdasarkan bab."
+    },
+    {
+      "en": "Works offline as a progressive web app.",
+      "id": "Bekerja secara offline sebagai aplikasi web progresif."
+    },
+    {
+      "en": "Live demo",
+      "id": "Live Demo"
+    },
+    {
       "en": "Semarang",
       "id": "Semarang"
     },
