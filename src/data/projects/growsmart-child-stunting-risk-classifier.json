@@ -29,7 +29,7 @@
     "points": [
       "[GrowSmart (capstone)](https://github.com/rcirasatti/GrowSmart-PrediksiStuntingAnak): neural network that classifies child stunting risk, 98.75% accuracy.",
       "[Sentiment analysis of 64,000 WhatsApp Play Store reviews](https://github.com/rcirasatti/SentimenAnalisis_RatingWhatsapp): Decision Tree, Random Forest, and CNN.",
-      "[Image classification](https://github.com/rcirasatti/KlasifikasiGambarMakanan) of about 25,000 images in 6 classes, exported to TFLite.",
+      "[Image classification](https://github.com/rcirasatti/intel-image-classification) of about 25,000 images in 6 classes, exported to TFLite.",
       "[Ship navigation clustering (DBSCAN) and classification (Random Forest)](https://github.com/rcirasatti/Clustering_and_Classification), about 97% accuracy.",
       "[Bike sharing data analysis](https://github.com/rcirasatti/AnalisisData_BikeSharing) with an interactive Streamlit dashboard."
     ]
