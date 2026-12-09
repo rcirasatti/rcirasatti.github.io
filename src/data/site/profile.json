@@ -5,7 +5,8 @@
   "email": "rcirasatti@gmail.com",
   "github": "https://github.com/rcirasatti",
   "linkedin": "https://www.linkedin.com/in/rucirasatti/",
-  "cv": "/Rucirasatti-Nariswana-CV.pdf",
+  "cv": "/cv/Rucirasatti-Nariswana-CV.pdf",
+  "cvId": "/cv/Rucirasatti-Nariswana-CV-ID.pdf",
   "intro": "I build Laravel systems for institutions, including the portal at polines.ac.id, and bring machine learning models into real products.",
   "availability": "Open to Laravel, React, and Python data roles",
   "photo": null

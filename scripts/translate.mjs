@@ -2,6 +2,7 @@
 // Run by the deploy workflow. Existing entries are never changed, so corrections made in the CMS stay.
 // A text that cannot be translated safely is skipped: the site shows it in English and the next run retries.
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { cvTexts } from './cv-data.mjs';
 
 const FILE = 'src/data/translations.json';
 const API = process.env.TRANSLATE_API || 'https://api.mymemory.translated.net/get';
@@ -28,6 +29,8 @@ function collect() {
     texts.push(...(project.links || []).map((link) => link.label));
     texts.push(...(project.images || []).map((image) => image.caption));
   }
+  // the CV's own wording, so the Indonesian CV follows (scripts/cv-data.mjs)
+  texts.push(...cvTexts());
   // a bare address such as polines.ac.id needs no translation
   return {
     texts: [...new Set(texts)].filter((text) => text?.trim() && !/^\S+\.\S+$/.test(text)),

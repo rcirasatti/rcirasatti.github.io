@@ -18,5 +18,14 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/money_record"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 17,
+    "dates": "2023",
+    "tech": "Flutter",
+    "points": [
+      "Personal finance mobile app for recording income and expenses."
+    ]
+  }
 }

@@ -49,5 +49,13 @@
       "label": "CMS source code",
       "href": "https://github.com/rcirasatti/cms-webprofile"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 9,
+    "title": "Company Profile & Organization Websites",
+    "points": [
+      "[OmahIoT company profile](https://omahiot.com) with its CMS, [a youth organization website (Batursari)](https://github.com/rcirasatti/cms-karangtaruna), and [a foundation website](https://rcirasatti.github.io/yayasan/)."
+    ]
+  }
 }

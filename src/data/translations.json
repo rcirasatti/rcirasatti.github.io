@@ -1,3 +1,340 @@
 {
-  "items": []
+  "items": [
+    {
+      "en": "Semarang",
+      "id": "Semarang"
+    },
+    {
+      "en": "Ponorogo",
+      "id": "Ponorogo"
+    },
+    {
+      "en": "Data & Machine Learning",
+      "id": "Data & Machine Learning"
+    },
+    {
+      "en": "Git, GitHub, Postman, Figma, Odoo, Flutter",
+      "id": "Git, GitHub, Postman, Figma, Odoo, Flutter"
+    },
+    {
+      "en": "Tools",
+      "id": "Tools"
+    },
+    {
+      "en": "Web Developer & Data Analyst at CV. OmahIoT and Computer Engineering Technology graduate (Politeknik Negeri Semarang, GPA 3.91/4.00). Main contributor to 12 websites and systems for Politeknik Negeri Semarang, plus an ERP system and machine learning models built on real data.",
+      "id": "Web Developer & Data Analyst di CV. OmahIoT dan lulusan Sarjana Terapan Teknologi Rekayasa Komputer (Politeknik Negeri Semarang, IPK 3,91/4,00). Kontributor utama 12 website dan sistem Politeknik Negeri Semarang, serta pengembang sistem ERP dan model machine learning berbasis data nyata."
+    },
+    {
+      "en": "Develop and maintain Laravel websites and CMS for Politeknik Negeri Semarang, and process data for prediction and optimization projects (see Projects).",
+      "id": "Mengembangkan dan memelihara website serta CMS berbasis Laravel untuk Politeknik Negeri Semarang, dan mengolah data untuk proyek prediksi dan optimasi (lihat Proyek)."
+    },
+    {
+      "en": "Data Science Facilitator",
+      "id": "Fasilitator Data Science"
+    },
+    {
+      "en": "Remote",
+      "id": "Daring"
+    },
+    {
+      "en": "Guided about 20 learners through 16 weekly consultation sessions (4.90/5.00 satisfaction) and assisted 14 instructor-led sessions (4.64/5.00); graduation rate 88%.",
+      "id": "Membimbing sekitar 20 peserta dalam 16 sesi konsultasi mingguan (kepuasan 4,90/5,00) dan mendampingi 14 sesi pelatihan yang dipandu instruktur (4,64/5,00); tingkat kelulusan 88%."
+    },
+    {
+      "en": "Software Developer Intern",
+      "id": "Software Developer (Magang)"
+    },
+    {
+      "en": "Built a project-management ERP and the company profile website; analyzed rainfall and flood sensor data in Python. Internship rated [Very Good](https://drive.google.com/file/d/1hLKPJ6_CvvxtgirmQ5l5nlFAzQpJrdAC/view).",
+      "id": "Membangun ERP manajemen proyek dan website profil perusahaan; menganalisis data sensor curah hujan dan banjir dengan Python. Lulus magang dengan predikat [Sangat Baik](https://drive.google.com/file/d/1hLKPJ6_CvvxtgirmQ5l5nlFAzQpJrdAC/view)."
+    },
+    {
+      "en": "Machine Learning Engineer Cohort",
+      "id": "Peserta Machine Learning Engineer"
+    },
+    {
+      "en": "Graduated with an average score of 93.2/100 across 936 training hours.",
+      "id": "Lulus dengan nilai rata-rata 93,2/100 dari 936 jam pelatihan."
+    },
+    {
+      "en": "[Web Programming Intern](https://drive.google.com/file/d/1Xr790p72LWlNUiQIjWWIjNKjqIiUa957/view)",
+      "id": "[Web Programmer (Magang)](https://drive.google.com/file/d/1Xr790p72LWlNUiQIjWWIjNKjqIiUa957/view)"
+    },
+    {
+      "en": "Built CRUD applications with CodeIgniter 3 and Knockout.js on MySQL; converted Photoshop and Figma designs into responsive Bootstrap pages.",
+      "id": "Membangun aplikasi CRUD dengan CodeIgniter 3 dan Knockout.js di atas MySQL; mengubah desain Photoshop dan Figma menjadi halaman Bootstrap yang responsif."
+    },
+    {
+      "en": "Politeknik Negeri Semarang Central Portal & CMS ([polines.ac.id](https://polines.ac.id))",
+      "id": "Portal Utama & CMS Politeknik Negeri Semarang ([polines.ac.id](https://polines.ac.id))"
+    },
+    {
+      "en": "Main contributor to the live official campus website: news, agenda, announcements, profiles, and documents, all managed from its CMS.",
+      "id": "Kontributor utama website resmi kampus: berita, agenda, pengumuman, profil, dan dokumen, semuanya dikelola melalui CMS."
+    },
+    {
+      "en": "Built a token-based REST API that syncs news, agenda, and announcements from department CMSs to the central portal, with admin approval.",
+      "id": "Membangun REST API berbasis token untuk sinkronisasi berita, agenda, dan pengumuman dari CMS jurusan ke portal utama, dengan persetujuan admin."
+    },
+    {
+      "en": "Five Department Websites ([Electrical](https://elektro.polines.ac.id), [Mechanical](https://mesin.polines.ac.id), [Civil](https://sipil.polines.ac.id), [Accounting](https://akuntansi.polines.ac.id), [Business Administration](https://administrasibisnis.polines.ac.id))",
+      "id": "Website Lima Jurusan ([Elektro](https://elektro.polines.ac.id), [Mesin](https://mesin.polines.ac.id), [Sipil](https://sipil.polines.ac.id), [Akuntansi](https://akuntansi.polines.ac.id), [Administrasi Bisnis](https://administrasibisnis.polines.ac.id))"
+    },
+    {
+      "en": "Lead developer of each department's public website: study programs, staff profiles, facilities, news, and agenda, synced automatically to the central portal.",
+      "id": "Pengembang utama website publik tiap jurusan: program studi, profil dosen, fasilitas, berita, dan agenda, tersinkron otomatis ke portal utama."
+    },
+    {
+      "en": "[ICT Unit](https://tik.polines.ac.id), Career & Entrepreneurship Unit, and [Academic Affairs](https://akademik.polines.ac.id) Websites",
+      "id": "Website [Unit TIK](https://tik.polines.ac.id), Unit Karier & Kewirausahaan, dan [Bagian Akademik](https://akademik.polines.ac.id)"
+    },
+    {
+      "en": "Built bilingual (ID/EN) portals with a publication CMS; the ICT Unit site became the template for the other units.",
+      "id": "Membangun portal dwibahasa (Indonesia/Inggris) dengan CMS publikasi; website Unit TIK menjadi template untuk unit lainnya."
+    },
+    {
+      "en": "SPMB Admissions Website",
+      "id": "Website SPMB (Penerimaan Mahasiswa Baru)"
+    },
+    {
+      "en": "Admission tracks, quotas, tuition, and payment guides; admissions CMS, web scraper, and content sync to the central portal.",
+      "id": "Informasi jalur seleksi, kuota, UKT, dan panduan pembayaran; CMS SPMB, web scraper, dan sinkronisasi konten ke portal utama."
+    },
+    {
+      "en": "[Polines Microcredential Platform](https://cert.polines.ac.id)",
+      "id": "[Platform Microcredential Polines](https://cert.polines.ac.id)"
+    },
+    {
+      "en": "Course registration and checkout, learner progress dashboard, and certificates with public verification.",
+      "id": "Pendaftaran dan pembayaran kursus, dashboard progres peserta, dan sertifikat dengan verifikasi publik."
+    },
+    {
+      "en": "[ORARI Application System](https://rcirasatti.github.io/orari-ascend/)",
+      "id": "[Sistem Pengajuan ORARI](https://rcirasatti.github.io/orari-ascend/)"
+    },
+    {
+      "en": "Submission, verification, charter, and exam-plan workflows with an admin dashboard.",
+      "id": "Alur pengajuan, verifikasi, piagam, dan rencana ujian dengan dashboard admin."
+    },
+    {
+      "en": "Courier Delivery Time Prediction & FTTH Route Optimization",
+      "id": "Prediksi Waktu Antar Kurir & Optimasi Rute FTTH"
+    },
+    {
+      "en": "Compared LSTM, hybrid, and Random Forest models on shipment data; about 98.6% of predictions within 1 day; route recommendation with NSGA-II.",
+      "id": "Membandingkan model LSTM, hybrid, dan Random Forest pada data pengiriman; sekitar 98,6% prediksi meleset paling lama 1 hari; rekomendasi rute dengan NSGA-II."
+    },
+    {
+      "en": "Cleaned field and cost data for FTTH fiber route optimization.",
+      "id": "Membersihkan data lapangan dan RAB untuk optimasi jalur kabel fiber FTTH."
+    },
+    {
+      "en": "[OmahIoT Project Management ERP](https://github.com/rcirasatti/ERP-PM)",
+      "id": "[ERP Manajemen Proyek OmahIoT](https://github.com/rcirasatti/ERP-PM)"
+    },
+    {
+      "en": "Modules for projects, budgets, quotations, inventory, suppliers, and tasks.",
+      "id": "Modul proyek, anggaran, penawaran, inventaris, supplier, dan tugas."
+    },
+    {
+      "en": "Company Profile & Organization Websites",
+      "id": "Website Profil Perusahaan & Organisasi"
+    },
+    {
+      "en": "[OmahIoT company profile](https://omahiot.com) with its CMS, [a youth organization website (Batursari)](https://github.com/rcirasatti/cms-karangtaruna), and [a foundation website](https://rcirasatti.github.io/yayasan/).",
+      "id": "[Website profil OmahIoT](https://omahiot.com) beserta CMS-nya, [website Karang Taruna Batursari](https://github.com/rcirasatti/cms-karangtaruna), dan [website yayasan](https://rcirasatti.github.io/yayasan/)."
+    },
+    {
+      "en": "[Laravel Blog REST API](https://github.com/rcirasatti/blog-api)",
+      "id": "[REST API Blog Laravel](https://github.com/rcirasatti/blog-api)"
+    },
+    {
+      "en": "High-performance CRUD API with automated end-to-end tests.",
+      "id": "API CRUD berperforma tinggi dengan pengujian end-to-end otomatis."
+    },
+    {
+      "en": "[Polines Website Redesign Prototype](https://rcirasatti.github.io/polines-elevate/)",
+      "id": "[Prototipe Redesain Website Polines](https://rcirasatti.github.io/polines-elevate/)"
+    },
+    {
+      "en": "Prototype of the new polines.ac.id with a sitemap and style guide.",
+      "id": "Prototipe tampilan baru polines.ac.id beserta sitemap dan panduan gaya."
+    },
+    {
+      "en": "[TKA High School Practice Web App](https://rcirasatti.github.io/TKA/)",
+      "id": "[Aplikasi Web Latihan TKA SMA](https://rcirasatti.github.io/TKA/)"
+    },
+    {
+      "en": "Offline-ready practice app with 271 questions across 5 subjects (Mathematics, Chemistry, Biology, English, Indonesian), including HOTS packages, organized by chapter.",
+      "id": "Aplikasi latihan soal yang bisa dipakai offline, berisi 271 soal dari 5 mata pelajaran (Matematika, Kimia, Biologi, Bahasa Inggris, Bahasa Indonesia), termasuk paket HOTS, disusun per bab."
+    },
+    {
+      "en": "[Fashion Product ETL Pipeline](https://github.com/rcirasatti/ETL-Pipeline-Fashion-Product)",
+      "id": "[ETL Pipeline Produk Fashion](https://github.com/rcirasatti/ETL-Pipeline-Fashion-Product)"
+    },
+    {
+      "en": "Scrapes product data, cleans it, converts prices to IDR, and loads the results into CSV, PostgreSQL, and Google Sheets; covered by unit tests.",
+      "id": "Mengambil data produk dari web, membersihkan data dan mengonversi harga ke Rupiah, lalu menyimpan ke CSV, PostgreSQL, dan Google Sheets; dilengkapi unit test."
+    },
+    {
+      "en": "Machine Learning Projects",
+      "id": "Proyek Machine Learning"
+    },
+    {
+      "en": "[GrowSmart (capstone)](https://github.com/rcirasatti/GrowSmart-PrediksiStuntingAnak): neural network that classifies child stunting risk, 98.75% accuracy.",
+      "id": "[GrowSmart (capstone)](https://github.com/rcirasatti/GrowSmart-PrediksiStuntingAnak): neural network untuk klasifikasi risiko stunting anak, akurasi 98,75%."
+    },
+    {
+      "en": "[Sentiment analysis of 64,000 WhatsApp Play Store reviews](https://github.com/rcirasatti/SentimenAnalisis_RatingWhatsapp): Decision Tree, Random Forest, and CNN.",
+      "id": "[Analisis sentimen 64.000 ulasan WhatsApp di Play Store](https://github.com/rcirasatti/SentimenAnalisis_RatingWhatsapp): Decision Tree, Random Forest, dan CNN."
+    },
+    {
+      "en": "[Image classification](https://github.com/rcirasatti/KlasifikasiGambarMakanan) of about 25,000 images in 6 classes, exported to TFLite.",
+      "id": "[Klasifikasi sekitar 25.000 gambar](https://github.com/rcirasatti/KlasifikasiGambarMakanan) dalam 6 kelas, diekspor ke TFLite."
+    },
+    {
+      "en": "[Ship navigation clustering (DBSCAN) and classification (Random Forest)](https://github.com/rcirasatti/Clustering_and_Classification), about 97% accuracy.",
+      "id": "[Clustering (DBSCAN) dan klasifikasi (Random Forest) data navigasi kapal](https://github.com/rcirasatti/Clustering_and_Classification), akurasi sekitar 97%."
+    },
+    {
+      "en": "[Bike sharing data analysis](https://github.com/rcirasatti/AnalisisData_BikeSharing) with an interactive Streamlit dashboard.",
+      "id": "[Analisis data Bike Sharing](https://github.com/rcirasatti/AnalisisData_BikeSharing) dengan dashboard interaktif Streamlit."
+    },
+    {
+      "en": "CMS for company profiles: hero, portfolio, projects, clients, and activity logs.",
+      "id": "CMS untuk website profil perusahaan: hero, portofolio, proyek, klien, dan log aktivitas."
+    },
+    {
+      "en": "[Population Information System (team project)](https://github.com/rcirasatti/pbl-sistem-penduduk)",
+      "id": "[Sistem Informasi Kependudukan (proyek tim)](https://github.com/rcirasatti/pbl-sistem-penduduk)"
+    },
+    {
+      "en": "Campus project-based learning app for managing resident data.",
+      "id": "Aplikasi project-based learning kampus untuk mengelola data penduduk."
+    },
+    {
+      "en": "Personal finance mobile app for recording income and expenses.",
+      "id": "Aplikasi mobile untuk mencatat pemasukan dan pengeluaran pribadi."
+    },
+    {
+      "en": "[\"Smart Water Quality Monitoring with IoT and AI: An XGBoost Approach to Household Water Suitability,\"](https://idm.or.id/JSCR/index.php/JSCR/article/view/753) Journal of Scientech Research and Development, Vol. 6 No. 2 (2025). Co-author.",
+      "id": "[\"Smart Water Quality Monitoring dengan IoT dan AI: Pendekatan XGBoost dalam Kelayakan Air Rumah Tangga,\"](https://idm.or.id/JSCR/index.php/JSCR/article/view/753) Journal of Scientech Research and Development, Vol. 6 No. 2 (2025). Penulis pendamping."
+    },
+    {
+      "en": "[\"Information Retrieval Related to Information Regarding Covid-19 Using Transformers Architecture,\"](https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/2606) Jurnal Teknik Informatika (JUTIF), Vol. 6 No. 2 (2025). Co-author.",
+      "id": "[\"Information Retrieval Related to Information Regarding Covid-19 Using Transformers Architecture,\"](https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/2606) Jurnal Teknik Informatika (JUTIF), Vol. 6 No. 2 (2025). Penulis pendamping."
+    },
+    {
+      "en": "Web Development",
+      "id": "Pengembangan Web"
+    },
+    {
+      "en": "Laravel 11, PHP, React, TypeScript, JavaScript, Vue.js, Inertia.js, Vite, Tailwind CSS, Bootstrap, REST API, MySQL, database design",
+      "id": "Laravel 11, PHP, React, TypeScript, JavaScript, Vue.js, Inertia.js, Vite, Tailwind CSS, Bootstrap, REST API, MySQL, desain database"
+    },
+    {
+      "en": "System Integration",
+      "id": "Integrasi Sistem"
+    },
+    {
+      "en": "API-based content sync between websites, web scraping, bilingual websites",
+      "id": "sinkronisasi konten antar-website lewat API, web scraping, website dwibahasa"
+    },
+    {
+      "en": "Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Matplotlib, Seaborn, Streamlit, ETL, EDA, time-series analysis",
+      "id": "Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Matplotlib, Seaborn, Streamlit, ETL, EDA, analisis deret waktu"
+    },
+    {
+      "en": "Networking & IoT",
+      "id": "Jaringan & IoT"
+    },
+    {
+      "en": "MikroTik (MTCNA), IoT sensor data processing",
+      "id": "MikroTik (MTCNA), pengolahan data sensor IoT"
+    },
+    {
+      "en": "[Coding Camp Facilitator](https://drive.google.com/file/d/1X-EjN8QrHWH1dDFn5_o47gg5DBvmfj8C/view)",
+      "id": "[Fasilitator Coding Camp](https://drive.google.com/file/d/1X-EjN8QrHWH1dDFn5_o47gg5DBvmfj8C/view)"
+    },
+    {
+      "en": "[TOEFL (score 590)](https://drive.google.com/file/d/1kUZ2-xPA8gKsIzV8EKctZ2trrpp2ipJd/view)",
+      "id": "[TOEFL (skor 590)](https://drive.google.com/file/d/1kUZ2-xPA8gKsIzV8EKctZ2trrpp2ipJd/view)"
+    },
+    {
+      "en": "[TOEIC Listening & Reading (score 505)](https://drive.google.com/file/d/1vpP9RmiBa9V4S8oOtCNAWE9CLTp6gjPL/view)",
+      "id": "[TOEIC Listening & Reading (skor 505)](https://drive.google.com/file/d/1vpP9RmiBa9V4S8oOtCNAWE9CLTp6gjPL/view)"
+    },
+    {
+      "en": "[English for Business Communication (90%)](https://drive.google.com/file/d/1rP-IR1YDXlUDNLjEmg4iFLwkzelDg7Ii/view)",
+      "id": "[English for Business Communication (nilai 90%)](https://drive.google.com/file/d/1rP-IR1YDXlUDNLjEmg4iFLwkzelDg7Ii/view)"
+    },
+    {
+      "en": "Dicoding Courses",
+      "id": "Kelas Dicoding"
+    },
+    {
+      "en": "**ML & AI:** [Applied Machine Learning](https://www.dicoding.com/certificates/GRX536RVKZ0M), [Machine Learning Development](https://www.dicoding.com/certificates/4EXGVREGGXRL), [Machine Learning for Beginners](https://www.dicoding.com/certificates/KEXL7V0LMXG2), [AI Fundamentals](https://www.dicoding.com/certificates/QLZ9379WEZ5D), [Prompt Engineering for Software Developers](https://www.dicoding.com/certificates/0LZ0Y8YNQX65)",
+      "id": "**ML & AI:** [Machine Learning Terapan](https://www.dicoding.com/certificates/GRX536RVKZ0M), [Belajar Pengembangan Machine Learning](https://www.dicoding.com/certificates/4EXGVREGGXRL), [Belajar Machine Learning untuk Pemula](https://www.dicoding.com/certificates/KEXL7V0LMXG2), [Belajar Dasar AI](https://www.dicoding.com/certificates/QLZ9379WEZ5D), [Prompt Engineering untuk Software Developer](https://www.dicoding.com/certificates/0LZ0Y8YNQX65)"
+    },
+    {
+      "en": "**Data:** [Data Analysis with Python](https://www.dicoding.com/certificates/MRZMNWNY3PYQ), [Data Analysis for Beginners](https://www.dicoding.com/certificates/NVP7NVNW4ZR0), [Data Science Fundamentals](https://www.dicoding.com/certificates/GRX5JW91KX0M), [Data Processing Fundamentals](https://www.dicoding.com/certificates/2VX3K90QJXYQ), [Mathematics for Data Science](https://www.dicoding.com/certificates/53XE102DVZRN), [Data Visualization Fundamentals](https://www.dicoding.com/certificates/GRX53OEQKZ0M), [SQL Fundamentals](https://www.dicoding.com/certificates/L4PQE5GNVPO1)",
+      "id": "**Data:** [Belajar Analisis Data dengan Python](https://www.dicoding.com/certificates/MRZMNWNY3PYQ), [Belajar Analisis Data untuk Pemula](https://www.dicoding.com/certificates/NVP7NVNW4ZR0), [Belajar Dasar Data Science](https://www.dicoding.com/certificates/GRX5JW91KX0M), [Belajar Fundamental Pemrosesan Data](https://www.dicoding.com/certificates/2VX3K90QJXYQ), [Belajar Matematika untuk Data Science](https://www.dicoding.com/certificates/53XE102DVZRN), [Belajar Dasar Visualisasi Data](https://www.dicoding.com/certificates/GRX53OEQKZ0M), [Belajar Dasar Structured Query Language (SQL)](https://www.dicoding.com/certificates/L4PQE5GNVPO1)"
+    },
+    {
+      "en": "**Programming & Cloud:** [Getting Started with Python](https://www.dicoding.com/certificates/2VX3K5YENXYQ), [Programming Logic 101](https://www.dicoding.com/certificates/KEXL706W4XG2), [Git with GitHub](https://www.dicoding.com/certificates/1RXYE0Y61ZVM), [Cloud & Gen AI on AWS](https://www.dicoding.com/certificates/4EXG1GQ4DPRL), [Financial Literacy 101](https://www.dicoding.com/certificates/NVP75VRYWXR0)",
+      "id": "**Pemrograman & Cloud:** [Memulai Pemrograman dengan Python](https://www.dicoding.com/certificates/2VX3K5YENXYQ), [Pengenalan ke Logika Pemrograman](https://www.dicoding.com/certificates/KEXL706W4XG2), [Belajar Dasar Git dengan GitHub](https://www.dicoding.com/certificates/1RXYE0Y61ZVM), [Belajar Dasar Cloud dan Gen AI di AWS](https://www.dicoding.com/certificates/4EXG1GQ4DPRL), [Financial Literacy 101](https://www.dicoding.com/certificates/NVP75VRYWXR0)"
+    },
+    {
+      "en": "[Registered Copyright No. 000540382](https://drive.google.com/file/d/10wHd5kPbgHxnjnkXbXvIAI23V2apnjQJ/view)",
+      "id": "[Hak Cipta Terdaftar No. 000540382](https://drive.google.com/file/d/10wHd5kPbgHxnjnkXbXvIAI23V2apnjQJ/view)"
+    },
+    {
+      "en": "COVID-19 semantic search engine prototype",
+      "id": "prototipe mesin pencari semantik informasi COVID-19"
+    },
+    {
+      "en": "[Software Engineering Competency Test: Very Competent](https://drive.google.com/file/d/152NWr3sypbBSoln_ikef4_97Ea0WpEfW/view)",
+      "id": "[Uji Kompetensi Rekayasa Perangkat Lunak: Sangat Kompeten](https://drive.google.com/file/d/152NWr3sypbBSoln_ikef4_97Ea0WpEfW/view)"
+    },
+    {
+      "en": "Bachelor of Applied Science in Computer Engineering Technology, GPA 3.91/4.00",
+      "id": "Sarjana Terapan Teknologi Rekayasa Komputer, IPK 3,91/4,00"
+    },
+    {
+      "en": "Thesis: [\"Design and Development of an Intelligent Cost Estimation Feature in an ERP System Using Multi-Model Machine Learning Comparative Analysis.\"](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) Compared 7 algorithms on 110 real transactions; Segmented Linear Regression selected (R-squared 0.77, MAPE 10.7%) and integrated into Laravel at 112 ms latency.",
+      "id": "Skripsi: [\"Rancang Bangun Fitur Intelligent Cost Estimation pada Sistem ERP Menggunakan Analisis Komparasi Multi-Model Machine Learning.\"](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) Membandingkan 7 algoritma pada 110 transaksi nyata; Segmented Linear Regression terpilih (R² 0,77, MAPE 10,7%) dan diintegrasikan ke Laravel dengan latensi 112 ms."
+    },
+    {
+      "en": "Software Engineering",
+      "id": "Rekayasa Perangkat Lunak"
+    },
+    {
+      "en": "Final competency test: **Very Competent**.",
+      "id": "Uji kompetensi akhir: **Sangat Kompeten**."
+    },
+    {
+      "en": "Final project: [Official Travel Request System](https://github.com/rcirasatti/SPPD) (CodeIgniter 3, MySQL) covering request, approval, letter issuance, and reporting with 3 user roles.",
+      "id": "Tugas akhir: [Sistem Surat Permohonan Perjalanan Dinas (SPPD)](https://github.com/rcirasatti/SPPD) dengan CodeIgniter 3 dan MySQL, meliputi pengajuan, persetujuan, penerbitan surat, dan laporan dengan 3 level pengguna."
+    },
+    {
+      "en": "BEM Polines (Student Executive Board)",
+      "id": "BEM Polines (Badan Eksekutif Mahasiswa)"
+    },
+    {
+      "en": "Deputy of Interests and Talents",
+      "id": "Wakil Bidang Minat dan Bakat"
+    },
+    {
+      "en": "Chaired the \"RuPaWan\" painting exhibition.",
+      "id": "Ketua pelaksana pameran lukisan \"RuPaWan\"."
+    },
+    {
+      "en": "Student Council, SMK Negeri 1 Jenangan",
+      "id": "OSIS SMK Negeri 1 Jenangan"
+    },
+    {
+      "en": "Dance Division Member",
+      "id": "Anggota Seksi Bidang Tari"
+    }
+  ]
 }

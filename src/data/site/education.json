@@ -3,21 +3,125 @@
     {
       "school": "Politeknik Negeri Semarang",
       "detail": "Bachelor of Applied Science in Computer Engineering Technology, GPA 3.91/4.00",
-      "dates": "2022 – 2026"
+      "dates": "2022 – 2026",
+      "location": "Semarang",
+      "cv": {
+        "show": "both",
+        "dates": "Aug 2022 – Aug 2026",
+        "points": [
+          "Thesis: [\"Design and Development of an Intelligent Cost Estimation Feature in an ERP System Using Multi-Model Machine Learning Comparative Analysis.\"](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) Compared 7 algorithms on 110 real transactions; Segmented Linear Regression selected (R-squared 0.77, MAPE 10.7%) and integrated into Laravel at 112 ms latency."
+        ]
+      }
     },
     {
       "school": "SMK Negeri 1 Jenangan",
       "detail": "Software Engineering, Competency Test: Very Competent",
-      "dates": "2019 – 2022"
+      "dates": "2019 – 2022",
+      "location": "Ponorogo",
+      "cv": {
+        "show": "full",
+        "dates": "Jul 2019 – Jun 2022",
+        "points": [
+          "Final competency test: **Very Competent**.",
+          "Final project: [Official Travel Request System](https://github.com/rcirasatti/SPPD) (CodeIgniter 3, MySQL) covering request, approval, letter issuance, and reporting with 3 user roles."
+        ],
+        "degree": "Software Engineering"
+      }
     }
   ],
   "certifications": [
-    "MikroTik Certified Network Associate (MTCNA), 2026",
-    "Oracle Academy Database Design, 2023",
-    "Dicoding: Applied Machine Learning",
-    "Dicoding: Data Analysis with Python",
-    "Dicoding: Fundamentals of Data Processing (ETL)",
-    "Dicoding: Cloud and Gen AI on AWS, 2026",
-    "Dicoding: Prompt Engineering for Software Developers, 2026"
+    {
+      "title": "[MikroTik Certified Network Associate (MTCNA)](https://drive.google.com/file/d/1Nq_jNz7ZUkahh52mZnpp4w7SLQ5dt55D/view)",
+      "issuer": "MikroTik",
+      "year": "2026",
+      "cv": {
+        "show": "both"
+      }
+    },
+    {
+      "title": "[Coding Camp Facilitator](https://drive.google.com/file/d/1X-EjN8QrHWH1dDFn5_o47gg5DBvmfj8C/view)",
+      "issuer": "DBS Foundation & Dicoding",
+      "year": "2026",
+      "cv": {
+        "show": "full"
+      }
+    },
+    {
+      "title": "[Big Data Analyst Associate](https://drive.google.com/file/d/1b56f9rcI7yZXDmlNiVtdMUfeThA9mRoH/view)",
+      "issuer": "Solusi247",
+      "year": "2025",
+      "cv": {
+        "show": "both"
+      }
+    },
+    {
+      "title": "[Machine Learning Engineer, Coding Camp](https://drive.google.com/file/d/1aOY1t6ufcbpXvqigKmb3IcSM0mZW93Dd/view)",
+      "issuer": "DBS Foundation & Dicoding",
+      "year": "2025",
+      "cv": {
+        "show": "both"
+      }
+    },
+    {
+      "title": "[TOEFL (score 590)](https://drive.google.com/file/d/1kUZ2-xPA8gKsIzV8EKctZ2trrpp2ipJd/view)",
+      "issuer": "Elskill English Course",
+      "year": "2025",
+      "cv": {
+        "show": "both"
+      }
+    },
+    {
+      "title": "[TOEIC Listening & Reading (score 505)](https://drive.google.com/file/d/1vpP9RmiBa9V4S8oOtCNAWE9CLTp6gjPL/view)",
+      "issuer": "ETS",
+      "year": "2025",
+      "cv": {
+        "show": "full"
+      }
+    },
+    {
+      "title": "[English for Business Communication (90%)](https://drive.google.com/file/d/1rP-IR1YDXlUDNLjEmg4iFLwkzelDg7Ii/view)",
+      "issuer": "TBI Bandung",
+      "year": "2025",
+      "cv": {
+        "show": "full"
+      }
+    },
+    {
+      "title": "Dicoding Courses",
+      "issuer": "",
+      "year": "2025 – 2026",
+      "points": [
+        "**ML & AI:** [Applied Machine Learning](https://www.dicoding.com/certificates/GRX536RVKZ0M), [Machine Learning Development](https://www.dicoding.com/certificates/4EXGVREGGXRL), [Machine Learning for Beginners](https://www.dicoding.com/certificates/KEXL7V0LMXG2), [AI Fundamentals](https://www.dicoding.com/certificates/QLZ9379WEZ5D), [Prompt Engineering for Software Developers](https://www.dicoding.com/certificates/0LZ0Y8YNQX65)",
+        "**Data:** [Data Analysis with Python](https://www.dicoding.com/certificates/MRZMNWNY3PYQ), [Data Analysis for Beginners](https://www.dicoding.com/certificates/NVP7NVNW4ZR0), [Data Science Fundamentals](https://www.dicoding.com/certificates/GRX5JW91KX0M), [Data Processing Fundamentals](https://www.dicoding.com/certificates/2VX3K90QJXYQ), [Mathematics for Data Science](https://www.dicoding.com/certificates/53XE102DVZRN), [Data Visualization Fundamentals](https://www.dicoding.com/certificates/GRX53OEQKZ0M), [SQL Fundamentals](https://www.dicoding.com/certificates/L4PQE5GNVPO1)",
+        "**Programming & Cloud:** [Getting Started with Python](https://www.dicoding.com/certificates/2VX3K5YENXYQ), [Programming Logic 101](https://www.dicoding.com/certificates/KEXL706W4XG2), [Git with GitHub](https://www.dicoding.com/certificates/1RXYE0Y61ZVM), [Cloud & Gen AI on AWS](https://www.dicoding.com/certificates/4EXG1GQ4DPRL), [Financial Literacy 101](https://www.dicoding.com/certificates/NVP75VRYWXR0)"
+      ],
+      "cv": {
+        "show": "full"
+      }
+    },
+    {
+      "title": "Oracle Academy: [Database Design](https://drive.google.com/file/d/1nHf3pKQ9o07jwMbqhF0skJEmhfjkzPDX/view); [Database Programming with SQL](https://drive.google.com/file/d/1ikxWEVJBH8V7fcbX9Qmaux6hHksyTUEQ/view)",
+      "issuer": "",
+      "year": "2023",
+      "cv": {
+        "show": "full"
+      }
+    },
+    {
+      "title": "[Registered Copyright No. 000540382](https://drive.google.com/file/d/10wHd5kPbgHxnjnkXbXvIAI23V2apnjQJ/view)",
+      "issuer": "COVID-19 semantic search engine prototype",
+      "year": "2023",
+      "cv": {
+        "show": "full"
+      }
+    },
+    {
+      "title": "[Software Engineering Competency Test: Very Competent](https://drive.google.com/file/d/152NWr3sypbBSoln_ikef4_97Ea0WpEfW/view)",
+      "issuer": "PT Promedia Citra Informatindo",
+      "year": "2022",
+      "cv": {
+        "show": "full"
+      }
+    }
   ]
 }

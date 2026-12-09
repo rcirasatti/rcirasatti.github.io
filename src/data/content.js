@@ -45,4 +45,11 @@ export const skills = skillsData.groups;
 
 export const education = educationData.items;
 
-export const certifications = educationData.certifications;
+// Certifications are written for the CV: [Name](link) for a link and **bold**. The site shows the name,
+// linked when the whole name is one link, then the issuer and the year.
+const plain = (text = '') => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, '');
+export const certifications = (educationData.certifications || []).map((cert) => ({
+  name: plain(cert.title),
+  href: /^\[[^\]]+\]\(([^)\s]+)\)$/.exec(cert.title || '')?.[1] || null,
+  rest: [plain(cert.issuer), cert.year].filter(Boolean).join(', '),
+}));

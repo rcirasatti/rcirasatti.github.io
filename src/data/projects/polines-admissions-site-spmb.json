@@ -13,5 +13,15 @@
     "PHP",
     "MySQL"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "full",
+    "order": 4,
+    "title": "SPMB Admissions Website",
+    "dates": "May 2026 – Sep 2026",
+    "tech": "Laravel 11, MySQL",
+    "points": [
+      "Admission tracks, quotas, tuition, and payment guides; admissions CMS, web scraper, and content sync to the central portal."
+    ]
+  }
 }

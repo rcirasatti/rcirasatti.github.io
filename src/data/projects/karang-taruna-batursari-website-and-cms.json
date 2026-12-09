@@ -26,5 +26,8 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/cms-karangtaruna"
     }
-  ]
+  ],
+  "cv": {
+    "show": "none"
+  }
 }

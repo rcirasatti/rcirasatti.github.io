@@ -20,5 +20,8 @@
     "CSS",
     "Bootstrap"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "none"
+  }
 }

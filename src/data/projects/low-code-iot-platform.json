@@ -13,5 +13,8 @@
     "Alpine.js",
     "MySQL"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "none"
+  }
 }

@@ -13,5 +13,8 @@
     "Pandas",
     "Excel"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "none"
+  }
 }

@@ -1,0 +1,36 @@
+{
+  "order": 34,
+  "title": "CMS web profile",
+  "kind": "web",
+  "year": "2025",
+  "context": "Personal project",
+  "role": "Developer",
+  "status": "Completed",
+  "featured": false,
+  "images": [],
+  "summary": "A content management system for company profile websites.",
+  "points": [
+    "Manages the hero, portfolio, projects, and clients of a company profile.",
+    "Activity logs for every change."
+  ],
+  "stack": [
+    "Laravel 11",
+    "React",
+    "Inertia.js"
+  ],
+  "links": [
+    {
+      "type": "code",
+      "label": "Source code",
+      "href": "https://github.com/rcirasatti/cms-webprofile"
+    }
+  ],
+  "cv": {
+    "show": "full",
+    "order": 15,
+    "title": "[CMS Web Profile](https://github.com/rcirasatti/cms-webprofile)",
+    "points": [
+      "CMS for company profiles: hero, portfolio, projects, clients, and activity logs."
+    ]
+  }
+}

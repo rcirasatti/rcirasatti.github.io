@@ -15,5 +15,15 @@
     "Scikit-learn",
     "TensorFlow/Keras"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "both",
+    "order": 7,
+    "title": "Courier Delivery Time Prediction & FTTH Route Optimization",
+    "tech": "Python, TensorFlow, Scikit-learn",
+    "points": [
+      "Compared LSTM, hybrid, and Random Forest models on shipment data; about 98.6% of predictions within 1 day; route recommendation with NSGA-II.",
+      "Cleaned field and cost data for FTTH fiber route optimization."
+    ]
+  }
 }

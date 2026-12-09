@@ -18,5 +18,8 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/Lat_DataAnalisis_Python"
     }
-  ]
+  ],
+  "cv": {
+    "show": "none"
+  }
 }

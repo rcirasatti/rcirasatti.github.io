@@ -1,0 +1,36 @@
+{
+  "order": 33,
+  "title": "TKA high school practice app",
+  "kind": "web",
+  "year": "2026",
+  "context": "Personal project",
+  "role": "Developer",
+  "status": "Live",
+  "featured": false,
+  "images": [],
+  "summary": "Offline-ready practice app for the Indonesian high school academic test (TKA), organized by subject and chapter.",
+  "points": [
+    "271 questions across Mathematics, Chemistry, Biology, English, and Indonesian.",
+    "HOTS question packages, organized by chapter.",
+    "Works offline as a progressive web app."
+  ],
+  "stack": [
+    "JavaScript",
+    "PWA"
+  ],
+  "links": [
+    {
+      "type": "demo",
+      "label": "Live demo",
+      "href": "https://rcirasatti.github.io/TKA/"
+    }
+  ],
+  "cv": {
+    "show": "full",
+    "order": 12,
+    "title": "[TKA High School Practice Web App](https://rcirasatti.github.io/TKA/)",
+    "points": [
+      "Offline-ready practice app with 271 questions across 5 subjects (Mathematics, Chemistry, Biology, English, Indonesian), including HOTS packages, organized by chapter."
+    ]
+  }
+}

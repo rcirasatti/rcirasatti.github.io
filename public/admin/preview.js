@@ -263,7 +263,11 @@
           'ul',
           { className: 'plain compact' },
           items(entry, 'certifications').map(function (item, i) {
-            return h('li', { key: i }, item);
+            // written for the CV: [Name](link) and **bold**; shown here as plain text, like the site
+            var plain = function (text) {
+              return String(text || '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, '');
+            };
+            return h('li', { key: i }, [plain(item.title), plain(item.issuer), item.year].filter(Boolean).join(', '));
           })
         )
       )

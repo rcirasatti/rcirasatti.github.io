@@ -9,7 +9,13 @@
         "Implemented the REST API and approval workflow that syncs department content to the central portal.",
         "Built a microcredential course platform in Laravel.",
         "Processed courier shipment datasets and developed a delivery-time model (about 98.6% of predictions within 1 day)."
-      ]
+      ],
+      "cv": {
+        "show": "both",
+        "points": [
+          "Develop and maintain Laravel websites and CMS for Politeknik Negeri Semarang, and process data for prediction and optimization projects (see Projects)."
+        ]
+      }
     },
     {
       "title": "Data Science Facilitator",
@@ -17,7 +23,13 @@
       "dates": "Feb 2026 – Jul 2026",
       "points": [
         "Guided a class of about 20 learners through 16 weekly consultation sessions (4.90/5.00) and assisted 14 instructor-led sessions (4.64/5.00)."
-      ]
+      ],
+      "cv": {
+        "show": "both",
+        "points": [
+          "Guided about 20 learners through 16 weekly consultation sessions (4.90/5.00 satisfaction) and assisted 14 instructor-led sessions (4.64/5.00); graduation rate 88%."
+        ]
+      }
     },
     {
       "title": "Software Developer Intern",
@@ -27,7 +39,13 @@
         "Built a web-based ERP for project management, deployed to production.",
         "Built the first OmahIoT company profile website and its CMS; co-built the Karang Taruna Batursari website.",
         "Analyzed rainfall and flood sensor data in Python."
-      ]
+      ],
+      "cv": {
+        "show": "both",
+        "points": [
+          "Built a project-management ERP and the company profile website; analyzed rainfall and flood sensor data in Python. Internship rated [Very Good](https://drive.google.com/file/d/1hLKPJ6_CvvxtgirmQ5l5nlFAzQpJrdAC/view)."
+        ]
+      }
     },
     {
       "title": "Machine Learning Engineer Cohort",
@@ -36,7 +54,13 @@
       "points": [
         "Graduated with an average score of 93.2/100 across 936 training hours.",
         "Built the machine learning component of the GrowSmart capstone."
-      ]
+      ],
+      "cv": {
+        "show": "full",
+        "points": [
+          "Graduated with an average score of 93.2/100 across 936 training hours."
+        ]
+      }
     },
     {
       "title": "Web Programming Intern",
@@ -44,7 +68,14 @@
       "dates": "Jan 2021 – May 2021",
       "points": [
         "Built CRUD applications with CodeIgniter 3 and converted designs into responsive Bootstrap pages."
-      ]
+      ],
+      "cv": {
+        "show": "full",
+        "role": "[Web Programming Intern](https://drive.google.com/file/d/1Xr790p72LWlNUiQIjWWIjNKjqIiUa957/view)",
+        "points": [
+          "Built CRUD applications with CodeIgniter 3 and Knockout.js on MySQL; converted Photoshop and Figma designs into responsive Bootstrap pages."
+        ]
+      }
     }
   ]
 }

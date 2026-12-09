@@ -13,5 +13,8 @@
     "Vue.js",
     "Inertia.js"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "none"
+  }
 }

@@ -20,5 +20,15 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/ERP-PM"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 8,
+    "title": "[OmahIoT Project Management ERP](https://github.com/rcirasatti/ERP-PM)",
+    "dates": "Aug 2025 – Dec 2025",
+    "tech": "Laravel 11, MySQL",
+    "points": [
+      "Modules for projects, budgets, quotations, inventory, suppliers, and tasks."
+    ]
+  }
 }

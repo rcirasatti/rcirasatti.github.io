@@ -334,6 +334,7 @@ export default function App() {
   const [theme, setTheme] = usePreference('theme', pickTheme, 'light');
   const [motif, setMotif] = usePreference('motif', pickMotif, batikMotifs[0]);
   const { t, lang, setLang } = useLanguage();
+  const cvHref = (lang === 'id' && profile.cvId) || profile.cv;
   const [filter, setFilter] = useState('all');
   const [showAll, setShowAll] = useState(false);
   const [selected, setSelected] = useState(null);
@@ -426,7 +427,7 @@ export default function App() {
             <p className="lede">{t(profile.intro)}</p>
             <p className="availability">{t(availability)}</p>
             <p className="actions">
-              <a className="button" href={profile.cv} download>
+              <a className="button" href={cvHref} download>
                 {t('Download CV')}
               </a>
               <a className="button ghost" href={`mailto:${profile.email}`}>
@@ -625,7 +626,10 @@ export default function App() {
               <h3>{t('Certifications')}</h3>
               <ul className="plain compact">
                 {certifications.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item.name}>
+                    {item.href ? <ExternalLink href={item.href}>{item.name}</ExternalLink> : item.name}
+                    {item.rest && `, ${item.rest}`}
+                  </li>
                 ))}
               </ul>
             </div>
@@ -642,7 +646,7 @@ export default function App() {
             <a className="button" href={`mailto:${profile.email}`}>
               {profile.email}
             </a>
-            <a className="button ghost" href={profile.cv} download>
+            <a className="button ghost" href={cvHref} download>
               {t('Download CV')}
             </a>
           </p>

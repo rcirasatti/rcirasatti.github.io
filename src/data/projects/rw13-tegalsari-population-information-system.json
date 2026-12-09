@@ -19,5 +19,14 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/pbl-sistem-penduduk"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 16,
+    "title": "[Population Information System (team project)](https://github.com/rcirasatti/pbl-sistem-penduduk)",
+    "tech": "Laravel",
+    "points": [
+      "Campus project-based learning app for managing resident data."
+    ]
+  }
 }

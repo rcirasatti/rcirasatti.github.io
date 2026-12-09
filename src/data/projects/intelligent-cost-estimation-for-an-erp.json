@@ -33,5 +33,8 @@
       "label": "Thesis record",
       "href": "https://etd.polines.ac.id/index.php?p=show_detail&id=16945"
     }
-  ]
+  ],
+  "cv": {
+    "show": "none"
+  }
 }

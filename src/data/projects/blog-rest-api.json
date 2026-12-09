@@ -19,5 +19,14 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/blog-api"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 10,
+    "title": "[Laravel Blog REST API](https://github.com/rcirasatti/blog-api)",
+    "tech": "Laravel Octane, RoadRunner, PHPUnit, Selenium",
+    "points": [
+      "High-performance CRUD API with automated end-to-end tests."
+    ]
+  }
 }

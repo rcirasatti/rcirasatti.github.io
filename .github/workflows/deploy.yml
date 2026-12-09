@@ -54,7 +54,17 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      # The CV is set in Arial. Without it Chrome falls back to Liberation Sans, which has the same widths.
+      - name: Install Arial for the CV
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          echo 'ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true' | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ttf-mscorefonts-installer
+          fc-match Arial
       - run: npm ci
+      # also prints the CV PDFs from src/data/cv into dist/cv (scripts/build-cv.mjs)
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

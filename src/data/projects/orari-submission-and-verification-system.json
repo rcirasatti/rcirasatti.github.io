@@ -32,5 +32,15 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/orari"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 6,
+    "title": "[ORARI Application System](https://rcirasatti.github.io/orari-ascend/)",
+    "dates": "Feb 2026 – Mar 2026",
+    "tech": "Laravel, React",
+    "points": [
+      "Submission, verification, charter, and exam-plan workflows with an admin dashboard."
+    ]
+  }
 }

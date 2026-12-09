@@ -18,5 +18,14 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/ETL-Pipeline-Fashion-Product"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 13,
+    "title": "[Fashion Product ETL Pipeline](https://github.com/rcirasatti/ETL-Pipeline-Fashion-Product)",
+    "tech": "Python, PostgreSQL, Google Sheets API",
+    "points": [
+      "Scrapes product data, cleans it, converts prices to IDR, and loads the results into CSV, PostgreSQL, and Google Sheets; covered by unit tests."
+    ]
+  }
 }

@@ -1,0 +1,51 @@
+{
+  "phone": "+62 857-3139-9138",
+  "website": "https://rcirasatti.github.io",
+  "summary": "Web Developer & Data Analyst at CV. OmahIoT and Computer Engineering Technology graduate (Politeknik Negeri Semarang, GPA 3.91/4.00). Main contributor to 12 websites and systems for Politeknik Negeri Semarang, plus an ERP system and machine learning models built on real data.",
+  "skills": [
+    {
+      "group": "Web Development",
+      "items": "Laravel 11, PHP, React, TypeScript, JavaScript, Vue.js, Inertia.js, Vite, Tailwind CSS, Bootstrap, REST API, MySQL, database design"
+    },
+    {
+      "group": "System Integration",
+      "items": "API-based content sync between websites, web scraping, bilingual websites"
+    },
+    {
+      "group": "Data & Machine Learning",
+      "items": "Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Matplotlib, Seaborn, Streamlit, ETL, EDA, time-series analysis"
+    },
+    {
+      "group": "Networking & IoT",
+      "items": "MikroTik (MTCNA), IoT sensor data processing"
+    },
+    {
+      "group": "Tools",
+      "items": "Git, GitHub, Postman, Figma, Odoo, Flutter"
+    }
+  ],
+  "organizations": [
+    {
+      "org": "BEM Polines (Student Executive Board)",
+      "role": "Deputy of Interests and Talents",
+      "location": "Semarang",
+      "dates": "2023 – 2024",
+      "points": [
+        "Chaired the \"RuPaWan\" painting exhibition."
+      ],
+      "cv": {
+        "show": "full"
+      }
+    },
+    {
+      "org": "Student Council, SMK Negeri 1 Jenangan",
+      "role": "Dance Division Member",
+      "location": "Ponorogo",
+      "dates": "2019 – 2020",
+      "points": [],
+      "cv": {
+        "show": "full"
+      }
+    }
+  ]
+}

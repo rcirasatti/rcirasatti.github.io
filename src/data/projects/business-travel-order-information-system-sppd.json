@@ -13,5 +13,8 @@
     "PHP",
     "MySQL"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "none"
+  }
 }

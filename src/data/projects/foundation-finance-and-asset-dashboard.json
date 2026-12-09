@@ -27,5 +27,8 @@
       "label": "Prototype demo",
       "href": "https://rcirasatti.github.io/yayasan/"
     }
-  ]
+  ],
+  "cv": {
+    "show": "none"
+  }
 }

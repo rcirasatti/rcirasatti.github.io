@@ -12,5 +12,8 @@
     "Laravel",
     "JavaScript"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "none"
+  }
 }

@@ -32,5 +32,14 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/polines-elevate"
     }
-  ]
+  ],
+  "cv": {
+    "show": "full",
+    "order": 11,
+    "title": "[Polines Website Redesign Prototype](https://rcirasatti.github.io/polines-elevate/)",
+    "dates": "2026",
+    "points": [
+      "Prototype of the new polines.ac.id with a sitemap and style guide."
+    ]
+  }
 }

@@ -32,5 +32,16 @@
       "label": "polines.ac.id",
       "href": "https://polines.ac.id"
     }
-  ]
+  ],
+  "cv": {
+    "show": "both",
+    "order": 1,
+    "title": "Politeknik Negeri Semarang Central Portal & CMS ([polines.ac.id](https://polines.ac.id))",
+    "dates": "Jan 2026 – Present",
+    "tech": "Laravel 11, MySQL, Tailwind CSS",
+    "points": [
+      "Main contributor to the live official campus website: news, agenda, announcements, profiles, and documents, all managed from its CMS.",
+      "Built a token-based REST API that syncs news, agenda, and announcements from department CMSs to the central portal, with admin approval."
+    ]
+  }
 }

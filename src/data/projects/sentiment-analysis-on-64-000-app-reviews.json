@@ -19,5 +19,8 @@
       "label": "Source code",
       "href": "https://github.com/rcirasatti/SentimenAnalisis_RatingWhatsapp"
     }
-  ]
+  ],
+  "cv": {
+    "show": "none"
+  }
 }

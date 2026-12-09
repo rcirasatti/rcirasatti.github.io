@@ -13,5 +13,15 @@
     "PHP",
     "MySQL"
   ],
-  "links": []
+  "links": [],
+  "cv": {
+    "show": "full",
+    "order": 3,
+    "title": "[ICT Unit](https://tik.polines.ac.id), Career & Entrepreneurship Unit, and [Academic Affairs](https://akademik.polines.ac.id) Websites",
+    "dates": "Aug 2026 – Dec 2026",
+    "tech": "Laravel 11, MySQL",
+    "points": [
+      "Built bilingual (ID/EN) portals with a publication CMS; the ICT Unit site became the template for the other units."
+    ]
+  }
 }
