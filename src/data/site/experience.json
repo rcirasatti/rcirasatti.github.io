@@ -14,6 +14,12 @@
         "show": "both",
         "points": [
           "Develop and maintain Laravel websites and CMS for Politeknik Negeri Semarang, and process data for prediction and optimization projects (see Projects)."
+        ],
+        "shortPoints": [
+          "Main contributor to Laravel 11 portals and CMS for Politeknik Negeri Semarang: the central portal (live at [polines.ac.id](https://polines.ac.id)), plus SPMB admissions, a bilingual ICT Unit site, and five department websites.",
+          "Implemented a token-based REST API that syncs news, agenda, and announcements from department CMSs to the central portal with an admin approval workflow.",
+          "Built a microcredential course platform (Laravel): registration, checkout, progress dashboard, and publicly verifiable certificates.",
+          "Processed courier shipment datasets and developed a model to predict delivery time (about 98.6% of predictions within 1 day); cleaned field and cost data for FTTH route optimization."
         ]
       }
     },
@@ -28,6 +34,9 @@
         "show": "both",
         "points": [
           "Guided about 20 learners through 16 weekly consultation sessions (4.90/5.00 satisfaction) and assisted 14 instructor-led sessions (4.64/5.00); graduation rate 88%."
+        ],
+        "shortPoints": [
+          "Guided a class of about 20 learners through 16 weekly consultation sessions (4.90/5.00 satisfaction) and assisted 14 instructor-led training sessions (4.64/5.00); program graduation rate 88%."
         ]
       }
     },
@@ -44,6 +53,11 @@
         "show": "both",
         "points": [
           "Built a project-management ERP and the company profile website; analyzed rainfall and flood sensor data in Python. Internship rated [Very Good](https://drive.google.com/file/d/1hLKPJ6_CvvxtgirmQ5l5nlFAzQpJrdAC/view)."
+        ],
+        "shortPoints": [
+          "Built a web-based ERP for project management (Laravel 11): projects, budgets, quotations, inventory, suppliers, and tasks.",
+          "Built the first OmahIoT company profile website (React, Vite) and its Laravel CMS; co-built the Karang Taruna Batursari website and CMS.",
+          "Analyzed rainfall and flood sensor data in Python (cleaning, outliers, time-series charts, correlation). Internship rated [Very Good](https://drive.google.com/file/d/1hLKPJ6_CvvxtgirmQ5l5nlFAzQpJrdAC/view)."
         ]
       }
     },
@@ -56,9 +70,13 @@
         "Built the machine learning component of the GrowSmart capstone."
       ],
       "cv": {
-        "show": "full",
+        "show": "both",
         "points": [
           "Graduated with an average score of 93.2/100 across 936 training hours."
+        ],
+        "shortPoints": [
+          "Graduated with an average score of 93.2/100 across 936 training hours.",
+          "Capstone GrowSmart (team project): built the machine learning component, training a neural network that classifies child stunting risk (98.75% accuracy)."
         ]
       }
     },
@@ -70,10 +88,13 @@
         "Built CRUD applications with CodeIgniter 3 and converted designs into responsive Bootstrap pages."
       ],
       "cv": {
-        "show": "full",
+        "show": "both",
         "role": "[Web Programming Intern](https://drive.google.com/file/d/1Xr790p72LWlNUiQIjWWIjNKjqIiUa957/view)",
         "points": [
           "Built CRUD applications with CodeIgniter 3 and Knockout.js on MySQL; converted Photoshop and Figma designs into responsive Bootstrap pages."
+        ],
+        "shortPoints": [
+          "Built CRUD applications with CodeIgniter 3 (MVC) and Knockout.js (MVVM) on MySQL; converted Photoshop and Figma designs into responsive Bootstrap pages."
         ]
       }
     }

@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "en": "Built a microcredential course platform (Laravel): registration, checkout, progress dashboard, and publicly verifiable certificates.",
+      "id": "Membangun platform microcredential (Laravel): pendaftaran, pembayaran, dashboard progres, dan sertifikat terverifikasi."
+    },
+    {
+      "en": "Built a web-based ERP for project management (Laravel 11): projects, budgets, quotations, inventory, suppliers, and tasks.",
+      "id": "Membangun ERP manajemen proyek (Laravel 11): proyek, anggaran, penawaran, inventaris, supplier, dan tugas."
+    },
+    {
+      "en": "Analyzed rainfall and flood sensor data in Python (cleaning, outliers, time-series charts, correlation). Internship rated [Very Good](https://drive.google.com/file/d/1hLKPJ6_CvvxtgirmQ5l5nlFAzQpJrdAC/view).",
+      "id": "Menganalisis data sensor curah hujan dan banjir dengan Python (pembersihan, outlier, grafik deret waktu, korelasi). Lulus magang dengan predikat [Sangat Baik](https://drive.google.com/file/d/1hLKPJ6_CvvxtgirmQ5l5nlFAzQpJrdAC/view)."
+    },
+    {
+      "en": "Main contributor to Laravel 11 portals and CMS for Politeknik Negeri Semarang: the central portal (live at [polines.ac.id](https://polines.ac.id)), plus SPMB admissions, a bilingual ICT Unit site, and five department websites.",
+      "id": "Kontributor utama portal dan CMS Laravel 11 untuk Politeknik Negeri Semarang: portal utama (aktif di [polines.ac.id](https://polines.ac.id)), website SPMB, website Unit TIK dwibahasa, dan lima website jurusan."
+    },
+    {
+      "en": "Implemented a token-based REST API that syncs news, agenda, and announcements from department CMSs to the central portal with an admin approval workflow.",
+      "id": "Mengimplementasikan REST API berbasis token untuk sinkronisasi berita, agenda, dan pengumuman dari CMS jurusan ke portal utama dengan alur persetujuan admin."
+    },
+    {
+      "en": "Processed courier shipment datasets and developed a model to predict delivery time (about 98.6% of predictions within 1 day); cleaned field and cost data for FTTH route optimization.",
+      "id": "Mengolah dataset pengiriman kurir dan mengembangkan model prediksi waktu antar (sekitar 98,6% prediksi meleset paling lama 1 hari); membersihkan data lapangan dan RAB untuk optimasi rute FTTH."
+    },
+    {
+      "en": "Guided a class of about 20 learners through 16 weekly consultation sessions (4.90/5.00 satisfaction) and assisted 14 instructor-led training sessions (4.64/5.00); program graduation rate 88%.",
+      "id": "Membimbing satu kelas berisi sekitar 20 peserta dalam 16 sesi konsultasi mingguan (kepuasan 4,90/5,00) dan mendampingi 14 sesi pelatihan yang dipandu instruktur (4,64/5,00); tingkat kelulusan program 88%."
+    },
+    {
+      "en": "Built the first OmahIoT company profile website (React, Vite) and its Laravel CMS; co-built the Karang Taruna Batursari website and CMS.",
+      "id": "Membangun website profil perusahaan OmahIoT yang pertama (React, Vite) beserta CMS Laravel-nya; ikut membangun website dan CMS Karang Taruna Batursari."
+    },
+    {
+      "en": "Capstone GrowSmart (team project): built the machine learning component, training a neural network that classifies child stunting risk (98.75% accuracy).",
+      "id": "Capstone GrowSmart (proyek tim): membangun komponen machine learning, melatih neural network untuk klasifikasi risiko stunting anak (akurasi 98,75%)."
+    },
+    {
+      "en": "Built CRUD applications with CodeIgniter 3 (MVC) and Knockout.js (MVVM) on MySQL; converted Photoshop and Figma designs into responsive Bootstrap pages.",
+      "id": "Membangun aplikasi CRUD dengan CodeIgniter 3 (MVC) dan Knockout.js (MVVM) di atas MySQL; mengubah desain Photoshop dan Figma menjadi halaman Bootstrap yang responsif."
+    },
+    {
+      "en": "**[Thesis, Intelligent Cost Estimation for ERP](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) (2026):** built an Owner Estimate Cost (OEC) estimation feature for a project-management ERP. Compared 7 algorithms (Linear Regression, SVR, Ridge, Random Forest, XGBoost, ANN, Moving Average) on 110 real transactions, ranked by Borda Count. Segmented Linear Regression was selected (R-squared 0.77, MAPE 10.7%) and integrated into Laravel with 112 ms inference latency.",
+      "id": "**[Skripsi, Intelligent Cost Estimation untuk ERP](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) (2026):** membangun fitur estimasi Owner Estimate Cost (OEC) untuk ERP manajemen proyek. Membandingkan 7 algoritma (Linear Regression, SVR, Ridge, Random Forest, XGBoost, ANN, Moving Average) pada 110 transaksi nyata, diperingkat dengan Borda Count. Segmented Linear Regression terpilih (R² 0,77, MAPE 10,7%) dan diintegrasikan ke Laravel dengan latensi inferensi 112 ms."
+    },
+    {
+      "en": "[\"Smart Water Quality Monitoring with IoT and AI: An XGBoost Approach to Household Water Suitability,\"](https://idm.or.id/JSCR/index.php/JSCR/article/view/753) Journal of Scientech Research and Development, Vol. 6 No. 2 (2025)",
+      "id": "[\"Smart Water Quality Monitoring dengan IoT dan AI: Pendekatan XGBoost dalam Kelayakan Air Rumah Tangga,\"](https://idm.or.id/JSCR/index.php/JSCR/article/view/753) Journal of Scientech Research and Development, Vol. 6 No. 2 (2025)"
+    },
+    {
+      "en": "Co-creator of a [registered copyright](https://drive.google.com/file/d/10wHd5kPbgHxnjnkXbXvIAI23V2apnjQJ/view) (HKI No. 000540382, 2023): deep learning semantic text and image search engine prototype for COVID-19 information.",
+      "id": "Salah satu pencipta [hak cipta terdaftar](https://drive.google.com/file/d/10wHd5kPbgHxnjnkXbXvIAI23V2apnjQJ/view) (HKI No. 000540382, 2023): prototipe mesin pencari semantik teks dan gambar berbasis deep learning untuk informasi COVID-19."
+    },
+    {
+      "en": "Computer Engineering Technology graduate (Politeknik Negeri Semarang, GPA 3.91/4.00) with 1+ year of experience in web development (Laravel, React) and data analysis and machine learning (Python). Built institutional portals, an ERP system, and prediction models on real data.",
+      "id": "Lulusan Sarjana Terapan Teknologi Rekayasa Komputer (Politeknik Negeri Semarang, IPK 3,91/4,00) dengan pengalaman lebih dari 1 tahun di pengembangan web (Laravel, React) serta analisis data dan machine learning (Python). Membangun portal institusi, sistem ERP, dan model prediksi berbasis data nyata."
+    },
+    {
+      "en": "Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Matplotlib/Seaborn, Streamlit; data cleaning, EDA, ETL, time-series analysis",
+      "id": "Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Matplotlib/Seaborn, Streamlit; pembersihan data, EDA, ETL, analisis deret waktu"
+    },
+    {
+      "en": "Tools & Others",
+      "id": "Tools & Lainnya"
+    },
+    {
+      "en": "Git, GitHub, Postman, MikroTik (MTCNA), IoT data, database design",
+      "id": "Git, GitHub, Postman, MikroTik (MTCNA), data IoT, desain database"
+    },
+    {
+      "en": "**Certifications:** MikroTik Certified Network Associate (MTCNA, 2026) | Oracle Academy Database Design (2023) | Dicoding: Applied Machine Learning, Data Analysis with Python, Cloud & Gen AI on AWS (2026)",
+      "id": "**Sertifikat:** MikroTik Certified Network Associate (MTCNA, 2026) | Oracle Academy Database Design (2023) | Dicoding: Machine Learning Terapan, Belajar Analisis Data dengan Python, Belajar Dasar Cloud dan Gen AI di AWS (2026)"
+    },
+    {
+      "en": "**Language:** TOEFL 590 (2025) | TOEIC Listening & Reading 505 (2025)",
+      "id": "**Bahasa:** TOEFL 590 (2025) | TOEIC Listening & Reading 505 (2025)"
+    },
+    {
+      "en": "Web, Backend & Mobile",
+      "id": "Web, Backend & Mobile"
+    },
+    {
+      "en": "Data & ML",
+      "id": "Data & ML"
+    },
+    {
+      "en": "Laravel 11, PHP, React, TypeScript, JavaScript, Vite, Tailwind CSS, Bootstrap, REST API, MySQL, Odoo, Flutter, Figma",
+      "id": "Laravel 11, PHP, React, TypeScript, JavaScript, Vite, Tailwind CSS, Bootstrap, REST API, MySQL, Odoo, Flutter, Figma"
+    },
+    {
       "en": "A content management system for company profile websites.",
       "id": "Sistem manajemen konten untuk situs web profil perusahaan."
     },
@@ -358,7 +446,7 @@
     },
     {
       "en": "Chaired the \"RuPaWan\" painting exhibition.",
-      "id": "Ketua pelaksana pameran lukisan \"RuPaWan\"."
+      "id": "Mengetuai pameran lukisan \"RuPaWan\"."
     },
     {
       "en": "Student Council, SMK Negeri 1 Jenangan",

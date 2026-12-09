@@ -35,6 +35,7 @@
     }
   ],
   "cv": {
-    "show": "none"
+    "show": "short",
+    "short": "**[Thesis, Intelligent Cost Estimation for ERP](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) (2026):** built an Owner Estimate Cost (OEC) estimation feature for a project-management ERP. Compared 7 algorithms (Linear Regression, SVR, Ridge, Random Forest, XGBoost, ANN, Moving Average) on 110 real transactions, ranked by Borda Count. Segmented Linear Regression was selected (R-squared 0.77, MAPE 10.7%) and integrated into Laravel with 112 ms inference latency."
   }
 }

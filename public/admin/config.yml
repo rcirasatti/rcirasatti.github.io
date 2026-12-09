@@ -61,12 +61,13 @@ collections:
         collapsed: true
         hint: 'Project ini ikut CV otomatis. Kolom di bawah boleh kosong: CV memakai judul, tahun, teknologi, dan poin di atas.'
         fields:
-          - &cv_show { name: show, label: Tampil di CV, widget: select, default: full, hint: 'CV ringkas dipakai kalau lamaran minta 1 halaman.', options: [{ label: 'Tidak tampil di CV', value: none }, { label: 'CV lengkap saja', value: full }, { label: 'CV lengkap dan ringkas', value: both }] }
+          - &cv_show { name: show, label: Tampil di CV, widget: select, default: full, hint: 'CV ringkas dipakai kalau lamaran minta 1 halaman.', options: [{ label: 'Tidak tampil di CV', value: none }, { label: 'CV lengkap saja', value: full }, { label: 'CV lengkap dan ringkas', value: both }, { label: 'CV ringkas saja', value: short }] }
           - { name: order, label: Urutan di CV, widget: number, value_type: int, min: 0, default: 0, required: false, hint: 'Angka kecil tampil lebih dulu. 0 berarti paling atas.' }
           - { name: title, label: Judul di CV, widget: string, required: false, hint: 'Kosongkan untuk memakai judul project, diberi link ke link pertama. Bisa memakai [teks](https://alamat).' }
           - { name: dates, label: Periode di CV, widget: string, required: false, hint: 'Kosongkan untuk memakai tahun. Contoh: Feb 2026 – Mar 2026' }
           - { name: tech, label: Teknologi di CV, widget: string, required: false, hint: 'Kosongkan untuk memakai daftar teknologi, dipisah koma.' }
-          - { name: points, label: Poin di CV, widget: list, required: false, hint: 'Kosongkan untuk memakai poin penting. CV ringkas hanya memakai poin pertama.', field: { name: point, label: Poin, widget: text } }
+          - { name: points, label: Poin di CV, widget: list, required: false, hint: 'Kosongkan untuk memakai poin penting.', field: { name: point, label: Poin, widget: text } }
+          - { name: short, label: Teks di CV ringkas, widget: text, required: false, hint: 'Satu poin di bagian Projects & Publications. Kosongkan untuk memakai **Judul (tahun):** ringkasan.' }
 
   - name: site
     label: Halaman situs
@@ -141,7 +142,8 @@ collections:
                 fields:
                   - *cv_show
                   - { name: role, label: Posisi di CV, widget: string, required: false, hint: 'Kosongkan untuk memakai posisi di atas. Bisa memakai [teks](link sertifikat).' }
-                  - { name: points, label: Poin di CV, widget: list, required: false, hint: 'Kosongkan untuk memakai poin pekerjaan. CV ringkas hanya memakai poin pertama.', field: { name: point, label: Poin, widget: text } }
+                  - { name: points, label: Poin di CV, widget: list, required: false, hint: 'Kosongkan untuk memakai poin pekerjaan.', field: { name: point, label: Poin, widget: text } }
+                  - { name: shortPoints, label: Poin di CV ringkas, widget: list, required: false, hint: 'Kosongkan untuk memakai poin pekerjaan.', field: { name: point, label: Poin, widget: text } }
       - name: research
         label: Riset dan publikasi
         file: src/data/site/research.json
@@ -166,6 +168,7 @@ collections:
                 fields:
                   - *cv_show
                   - { name: text, label: Teks di CV, widget: text, required: false, hint: 'Kosongkan untuk memakai judul, jurnal, tahun, dan catatan peran di atas.' }
+                  - { name: short, label: Teks di CV ringkas, widget: text, required: false, hint: 'Digabung jadi satu poin Publications: co-authored … Kosongkan untuk memakai judul, jurnal, dan tahun.' }
       - name: skills
         label: Skills
         file: src/data/site/skills.json
@@ -201,7 +204,8 @@ collections:
                   - *cv_show
                   - { name: degree, label: Program di CV, widget: string, required: false, hint: 'Kosongkan untuk memakai Program dan nilai.' }
                   - { name: dates, label: Periode di CV, widget: string, required: false, hint: 'Kosongkan untuk memakai periode di atas. Contoh: Aug 2022 – Aug 2026' }
-                  - { name: points, label: Poin di CV, widget: list, required: false, hint: 'Skripsi, tugas akhir, predikat. CV ringkas hanya memakai poin pertama.', field: { name: point, label: Poin, widget: text } }
+                  - { name: points, label: Poin di CV, widget: list, required: false, hint: 'Skripsi, tugas akhir, predikat.', field: { name: point, label: Poin, widget: text } }
+                  - { name: shortPoints, label: Poin di CV ringkas, widget: list, required: false, hint: 'Kosong: CV ringkas menulis sekolah dan Program dan nilai dalam satu baris.', field: { name: point, label: Poin, widget: text } }
           - name: certifications
             label: Sertifikasi
             label_singular: Sertifikat
@@ -238,6 +242,7 @@ collections:
           - { name: phone, label: Nomor HP, widget: string, hint: 'Hanya tampil di CV.' }
           - { name: website, label: Alamat website, widget: string, hint: 'Mulai dengan https://' }
           - { name: summary, label: Ringkasan, widget: text, hint: 'Dua atau tiga kalimat di bawah judul Professional Summary.' }
+          - { name: shortSummary, label: Ringkasan di CV ringkas, widget: text, required: false, hint: 'Kosongkan untuk memakai Ringkasan.' }
           - name: skills
             label: Keahlian di CV
             label_singular: Kelompok keahlian
@@ -247,6 +252,18 @@ collections:
             fields:
               - { name: group, label: Nama kelompok, widget: string, hint: 'Contoh: Web Development' }
               - { name: items, label: Isi, widget: text, hint: 'Dipisah koma. Contoh: Laravel 11, PHP, React' }
+          - name: shortSkills
+            label: Keahlian di CV ringkas
+            label_singular: Kelompok keahlian
+            widget: list
+            required: false
+            collapsed: true
+            summary: '{{fields.group}}'
+            hint: 'Kosongkan untuk memakai Keahlian di CV.'
+            fields:
+              - { name: group, label: Nama kelompok, widget: string }
+              - { name: items, label: Isi, widget: text }
+          - { name: shortCertifications, label: Sertifikat di CV ringkas, widget: list, required: false, hint: 'Satu baris per kelompok, dipadatkan. Contoh: **Language:** TOEFL 590 (2025) | TOEIC 505 (2025)', field: { name: line, label: Baris, widget: text } }
           - name: organizations
             label: Organisasi
             label_singular: Organisasi

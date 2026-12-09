@@ -6,8 +6,8 @@ import { existsSync, mkdirSync, mkdtempSync, rmSync, statSync, writeFileSync } f
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { cvData } from './cv-data.mjs';
-import { page } from './cv-render.mjs';
+import { cvData, cvShortData } from './cv-data.mjs';
+import { page, shortPage } from './cv-render.mjs';
 
 const OUT = resolve(process.argv[2] || 'dist/cv');
 // The site links the two full CVs; the short ones are only linked from the CMS.
@@ -42,14 +42,14 @@ mkdirSync(OUT, { recursive: true });
 
 // The assembled CV for the preview in the CMS menu "CV (PDF)" (public/admin/preview.js).
 writeFileSync(join(OUT, 'cv-data.json'), JSON.stringify({
-  en: { full: cvData('full', 'en'), short: cvData('short', 'en') },
-  id: { full: cvData('full', 'id'), short: cvData('short', 'id') },
+  en: { full: cvData('full', 'en'), short: cvShortData('en') },
+  id: { full: cvData('full', 'id'), short: cvShortData('id') },
 }));
 
 try {
   for (const { variant, lang, pdf } of FILES) {
     const html = join(work, `cv-${variant}-${lang}.html`);
-    writeFileSync(html, page(cvData(variant, lang), lang));
+    writeFileSync(html, variant === 'short' ? shortPage(cvShortData(lang), lang) : page(cvData(variant, lang), lang));
     const target = join(OUT, pdf);
     rmSync(target, { force: true });
     execFileSync(browser, [

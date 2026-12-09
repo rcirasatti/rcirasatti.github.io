@@ -2,6 +2,7 @@
   "phone": "+62 857-3139-9138",
   "website": "https://rcirasatti.github.io",
   "summary": "Web Developer & Data Analyst at CV. OmahIoT and Computer Engineering Technology graduate (Politeknik Negeri Semarang, GPA 3.91/4.00). Main contributor to 12 websites and systems for Politeknik Negeri Semarang, plus an ERP system and machine learning models built on real data.",
+  "shortSummary": "Computer Engineering Technology graduate (Politeknik Negeri Semarang, GPA 3.91/4.00) with 1+ year of experience in web development (Laravel, React) and data analysis and machine learning (Python). Built institutional portals, an ERP system, and prediction models on real data.",
   "skills": [
     {
       "group": "Web Development",
@@ -24,6 +25,24 @@
       "items": "Git, GitHub, Postman, Figma, Odoo, Flutter"
     }
   ],
+  "shortSkills": [
+    {
+      "group": "Web, Backend & Mobile",
+      "items": "Laravel 11, PHP, React, TypeScript, JavaScript, Vite, Tailwind CSS, Bootstrap, REST API, MySQL, Odoo, Flutter, Figma"
+    },
+    {
+      "group": "Data & ML",
+      "items": "Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Matplotlib/Seaborn, Streamlit; data cleaning, EDA, ETL, time-series analysis"
+    },
+    {
+      "group": "Tools & Others",
+      "items": "Git, GitHub, Postman, MikroTik (MTCNA), IoT data, database design"
+    }
+  ],
+  "shortCertifications": [
+    "**Certifications:** MikroTik Certified Network Associate (MTCNA, 2026) | Oracle Academy Database Design (2023) | Dicoding: Applied Machine Learning, Data Analysis with Python, Cloud & Gen AI on AWS (2026)",
+    "**Language:** TOEFL 590 (2025) | TOEIC Listening & Reading 505 (2025)"
+  ],
   "organizations": [
     {
       "org": "BEM Polines (Student Executive Board)",
@@ -34,7 +53,7 @@
         "Chaired the \"RuPaWan\" painting exhibition."
       ],
       "cv": {
-        "show": "full"
+        "show": "both"
       }
     },
     {

@@ -335,14 +335,19 @@
     var data = JSON.parse(JSON.stringify(base));
     var shows = function (item) {
       var show = (item.cv && item.cv.show) || 'full';
-      return variant === 'short' ? show === 'both' : show !== 'none';
+      return show === 'full' || show === 'both';
     };
     var cut = function (points) {
-      points = (points || []).filter(Boolean);
-      return variant === 'short' ? points.slice(0, 1) : points;
+      return (points || []).filter(Boolean);
     };
-    if (lang === 'en' && edits.summary) data.summary = edits.summary;
     if (edits.phone && data.contact[1] && !data.contact[1].href) data.contact[1] = { text: edits.phone };
+    if (variant === 'short') {
+      if (lang === 'en' && edits.shortSummary) data.summary = edits.shortSummary;
+      if (lang === 'en' && edits.shortSkills) data.skills = edits.shortSkills;
+      if (lang === 'en' && edits.shortCertifications) data.certifications = edits.shortCertifications;
+      return data;
+    }
+    if (lang === 'en' && edits.summary) data.summary = edits.summary;
     if (lang === 'en' && edits.skills) data.skills = edits.skills;
     if (lang === 'en' && edits.organizations) {
       data.organizations = edits.organizations.filter(shows).map(function (org) {
@@ -394,12 +399,17 @@
       var edits = this.props.entry.get('data');
       edits = edits && edits.toJS ? edits.toJS() : {};
       var data = withEdits(this.state.data[view[1]][view[0]], edits, view[0], view[1]);
+      var short = view[0] === 'short';
+      var render = this.state.render;
       return h(
         'div',
         { style: { background: '#e9ebef', paddingBottom: '16px' } },
         bar,
-        h('style', null, this.state.render.css + '.cv-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:9mm 13mm;box-shadow:0 1px 6px rgba(0,0,0,.25)}'),
-        h('div', { className: 'cv cv-sheet', dangerouslySetInnerHTML: { __html: this.state.render.body(data, view[1]) } }),
+        h('style', null, render.css + render.shortCss + '.cv-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:9mm 13mm;box-shadow:0 1px 6px rgba(0,0,0,.25)}.cvs.cv-sheet{padding:8mm 13mm}'),
+        h('div', {
+          className: (short ? 'cvs' : 'cv') + ' cv-sheet',
+          dangerouslySetInnerHTML: { __html: short ? render.shortBody(data, view[1]) : render.body(data, view[1]) },
+        }),
         h('p', { style: { textAlign: 'center', color: '#666', fontFamily: 'Arial, sans-serif', fontSize: '12px' } },
           'Perubahan di menu lain (Project, Pengalaman, dan lainnya) muncul di sini setelah disimpan dan deploy selesai. Pemenggalan halaman lihat di PDF.')
       );

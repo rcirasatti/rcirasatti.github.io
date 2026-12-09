@@ -17,7 +17,7 @@
   ],
   "links": [],
   "cv": {
-    "show": "both",
+    "show": "full",
     "order": 7,
     "title": "Courier Delivery Time Prediction & FTTH Route Optimization",
     "tech": "Python, TensorFlow, Scikit-learn",

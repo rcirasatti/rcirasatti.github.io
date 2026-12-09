@@ -10,6 +10,9 @@
         "dates": "Aug 2022 – Aug 2026",
         "points": [
           "Thesis: [\"Design and Development of an Intelligent Cost Estimation Feature in an ERP System Using Multi-Model Machine Learning Comparative Analysis.\"](https://etd.polines.ac.id/index.php?p=show_detail&id=16945) Compared 7 algorithms on 110 real transactions; Segmented Linear Regression selected (R-squared 0.77, MAPE 10.7%) and integrated into Laravel at 112 ms latency."
+        ],
+        "shortPoints": [
+          "Co-creator of a [registered copyright](https://drive.google.com/file/d/10wHd5kPbgHxnjnkXbXvIAI23V2apnjQJ/view) (HKI No. 000540382, 2023): deep learning semantic text and image search engine prototype for COVID-19 information."
         ]
       }
     },
@@ -19,7 +22,7 @@
       "dates": "2019 – 2022",
       "location": "Ponorogo",
       "cv": {
-        "show": "full",
+        "show": "both",
         "dates": "Jul 2019 – Jun 2022",
         "points": [
           "Final competency test: **Very Competent**.",
@@ -35,7 +38,7 @@
       "issuer": "MikroTik",
       "year": "2026",
       "cv": {
-        "show": "both"
+        "show": "full"
       }
     },
     {
@@ -51,7 +54,7 @@
       "issuer": "Solusi247",
       "year": "2025",
       "cv": {
-        "show": "both"
+        "show": "full"
       }
     },
     {
@@ -59,7 +62,7 @@
       "issuer": "DBS Foundation & Dicoding",
       "year": "2025",
       "cv": {
-        "show": "both"
+        "show": "full"
       }
     },
     {
@@ -67,7 +70,7 @@
       "issuer": "Elskill English Course",
       "year": "2025",
       "cv": {
-        "show": "both"
+        "show": "full"
       }
     },
     {

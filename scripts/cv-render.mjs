@@ -139,4 +139,88 @@ function page(data, lang) {
     CSS + '\n</style></head><body><div class="cv">\n' + body(data, lang) + '</div></body></html>\n';
 }
 
-export { CSS as css, body, page };
+// ---- The short CV: one page, in the layout of the earlier one-page CV.
+// Role first on each job, projects and publications as bullets, certifications on two lines.
+const SHORT_HEADINGS = {
+  en: {
+    summary: 'Professional Summary',
+    work: 'Work Experience',
+    highlights: 'Projects & Publications',
+    skills: 'Technical Skills',
+    education: 'Education',
+    certifications: 'Certifications',
+    organizations: 'Organizational Experience',
+  },
+  id: {
+    summary: 'Ringkasan Profil',
+    work: 'Pengalaman Kerja',
+    highlights: 'Proyek & Publikasi',
+    skills: 'Keahlian Teknis',
+    education: 'Pendidikan',
+    certifications: 'Sertifikat',
+    organizations: 'Pengalaman Organisasi',
+  },
+};
+
+const SHORT_CSS = [
+  '.cvs{font-family:Arial,Helvetica,sans-serif;font-size:9.3pt;line-height:1.25;color:#111;background:#fff;text-align:left}',
+  '.cvs *{box-sizing:border-box}',
+  '.cvs h1{font-family:inherit;font-size:20pt;font-weight:bold;line-height:1.25;margin:0 0 1px;padding:0;color:#1f3a5f;letter-spacing:.5px;text-transform:none}',
+  '.cvs .contact{font-size:8.6pt;margin-bottom:3px;color:#333;padding-bottom:3px;border-bottom:3px solid #1f3a5f}',
+  '.cvs h2{font-family:inherit;font-size:10pt;font-weight:bold;line-height:1.25;text-transform:uppercase;color:#1f3a5f;border-bottom:1.5px solid #2f6fb0;margin:7px 0 3px;padding:0 0 1px;letter-spacing:.6px;break-after:avoid}',
+  '.cvs .row{display:flex;justify-content:space-between;gap:8px;margin-top:3px}',
+  '.cvs .d{white-space:nowrap}',
+  '.cvs ul{margin:1px 0 2px;padding:0 0 0 14px;list-style:disc}',
+  '.cvs li{margin:0 0 1px;padding:0}',
+  '.cvs p{margin:0 0 2px}',
+  '.cvs ul.n{list-style:none;padding-left:0}',
+  '.cvs a{color:inherit;text-decoration:none}',
+  '.cvs b{font-weight:bold}',
+  '.cvs .nw{white-space:nowrap}',
+].join('\n');
+
+function bullets(items, className) {
+  items = list(items);
+  return items.length
+    ? '<ul' + (className ? ' class="' + className + '"' : '') + '>' + items.map(function (item) {
+      return '<li>' + inline(item) + '</li>';
+    }).join('') + '</ul>'
+    : '';
+}
+
+function shortBody(data, lang) {
+  data = data || {};
+  const t = SHORT_HEADINGS[lang] || SHORT_HEADINGS.en;
+  const contact = list(data.contact).map(function (item) {
+    return item.href ? '<a href="' + escape(item.href) + '">' + escape(item.text) + '</a>' : escape(item.text);
+  }).join(' | ');
+  const row = function (left, right) {
+    return '<div class="row"><span>' + left + '</span><span class="d">' + escape(right) + '</span></div>';
+  };
+  let out = '<h1>' + escape(data.name) + '</h1>\n<div class="contact">' + contact + '</div>\n';
+  out += section(t.summary, data.summary ? '<p>' + inline(data.summary) + '</p>' : '');
+  out += section(t.work, list(data.work).map(function (job) {
+    const where = [job.org, job.location].filter(Boolean).map(inline).join(', ');
+    return row('<b>' + inline(job.role) + '</b>' + (where ? ', ' + where : ''), job.dates) + bullets(job.points);
+  }).join('\n'));
+  out += section(t.highlights, bullets(data.highlights));
+  out += section(t.skills, bullets(list(data.skills).map(function (group) {
+    return '**' + group.group + ':** ' + group.items;
+  }), 'n'));
+  out += section(t.education, list(data.education).map(function (school) {
+    return list(school.points).length
+      ? row('<b>' + inline(school.school) + '</b>', school.dates) + '<div>' + inline(school.detail) + '</div>' + bullets(school.points)
+      : row('<b>' + inline(school.school) + '</b>' + (school.detail ? ', ' + inline(school.detail) : ''), school.dates);
+  }).join('\n'));
+  out += section(t.certifications, bullets(data.certifications));
+  out += section(t.organizations, bullets(data.organizations));
+  return out;
+}
+
+function shortPage(data, lang) {
+  return '<!doctype html>\n<html lang="' + (lang === 'id' ? 'id' : 'en') + '"><head><meta charset="utf-8">' +
+    '<title>' + escape((data && data.name) || '') + ' - ' + (lang === 'id' ? 'CV' : 'Resume') + '</title>\n<style>\n@page{size:A4;margin:8mm 13mm}\nbody{margin:0}\n' +
+    SHORT_CSS + '\n</style></head><body><div class="cvs">\n' + shortBody(data, lang) + '</div></body></html>\n';
+}
+
+export { CSS as css, body, page, SHORT_CSS as shortCss, shortBody, shortPage };
