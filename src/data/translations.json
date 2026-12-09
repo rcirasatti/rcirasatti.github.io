@@ -309,8 +309,8 @@
       "id": "[Analisis sentimen 64.000 ulasan WhatsApp di Play Store](https://github.com/rcirasatti/SentimenAnalisis_RatingWhatsapp): Decision Tree, Random Forest, dan CNN."
     },
     {
-      "en": "[Image classification](https://github.com/rcirasatti/KlasifikasiGambarMakanan) of about 25,000 images in 6 classes, exported to TFLite.",
-      "id": "[Klasifikasi sekitar 25.000 gambar](https://github.com/rcirasatti/KlasifikasiGambarMakanan) dalam 6 kelas, diekspor ke TFLite."
+      "en": "[Image classification](https://github.com/rcirasatti/intel-image-classification) of about 25,000 images in 6 classes, exported to TFLite.",
+      "id": "[Klasifikasi sekitar 25.000 gambar](https://github.com/rcirasatti/intel-image-classification) dalam 6 kelas, diekspor ke TFLite."
     },
     {
       "en": "[Ship navigation clustering (DBSCAN) and classification (Random Forest)](https://github.com/rcirasatti/Clustering_and_Classification), about 97% accuracy.",
