@@ -227,16 +227,15 @@ collections:
     label: CV (PDF)
     description: >-
       CV dibuat otomatis dari menu Project, Pengalaman, Riset, dan Pendidikan dan sertifikasi (lihat Pengaturan CV di tiap item).
-      Di sini hanya yang tidak ada di website. Setelah disimpan, keempat PDF dibuat ulang beberapa menit kemudian:
-      lengkap https://rcirasatti.github.io/cv/Rucirasatti-Nariswana-CV.pdf dan https://rcirasatti.github.io/cv/Rucirasatti-Nariswana-CV-ID.pdf,
-      ringkas 1 halaman https://rcirasatti.github.io/cv/Rucirasatti-Nariswana-CV-Short.pdf dan https://rcirasatti.github.io/cv/Rucirasatti-Nariswana-CV-Ringkas-ID.pdf.
-      Teks CV Indonesia diambil dari menu Terjemahan otomatis; teks yang berisi link atau huruf tebal diterjemahkan sendiri di sana.
+      Buka Isi khusus CV untuk tombol unduh keempat PDF. Setelah menyimpan apa pun, PDF dibuat ulang beberapa menit kemudian.
     files:
       - name: cv_settings
         label: Isi khusus CV
         file: src/data/cv/cv.json
         editor: { preview: false }
         fields:
+          # buttons only (public/admin/preview.js); nothing is stored
+          - { name: downloads, label: Unduh CV, widget: cv-downloads, required: false }
           - { name: phone, label: Nomor HP, widget: string, hint: 'Hanya tampil di CV.' }
           - { name: website, label: Alamat website, widget: string, hint: 'Mulai dengan https://' }
           - { name: summary, label: Ringkasan, widget: text, hint: 'Dua atau tiga kalimat di bawah judul Professional Summary.' }

@@ -274,6 +274,44 @@
     );
   };
 
+  // "Unduh CV" field in the CV menu: links to the four PDFs the deploy prints (scripts/build-cv.mjs).
+  var CV_FILES = [
+    ['CV lengkap – Inggris', 'Rucirasatti-Nariswana-CV.pdf'],
+    ['CV lengkap – Indonesia', 'Rucirasatti-Nariswana-CV-ID.pdf'],
+    ['CV ringkas 1 halaman – Inggris', 'Rucirasatti-Nariswana-CV-Short.pdf'],
+    ['CV ringkas 1 halaman – Indonesia', 'Rucirasatti-Nariswana-CV-Ringkas-ID.pdf'],
+  ];
+  // a class, because Decap gives the control a ref
+  var CvDownloads = createClass({
+    render: function () {
+      return h(
+        'div',
+        { style: { display: 'flex', flexWrap: 'wrap', gap: '8px', padding: '12px 0' } },
+        CV_FILES.map(function (file) {
+          return h(
+            'a',
+            {
+              key: file[1],
+              href: 'https://rcirasatti.github.io/cv/' + file[1],
+              target: '_blank',
+              rel: 'noreferrer',
+              style: { padding: '8px 14px', borderRadius: '6px', background: '#3a69c7', color: '#fff', fontWeight: 600, textDecoration: 'none' },
+            },
+            '⬇ ' + file[0]
+          );
+        }),
+        h(
+          'p',
+          { style: { width: '100%', margin: '4px 0 0', color: '#798291', fontSize: '13px' } },
+          'Selalu versi terbaru setelah deploy selesai (beberapa menit setelah menyimpan).'
+        )
+      );
+    },
+  });
+  CMS.registerWidget('cv-downloads', CvDownloads, function () {
+    return null;
+  });
+
   CMS.registerPreviewStyle('/admin/site.css');
   CMS.registerPreviewStyle(
     'https://fonts.googleapis.com/css2?family=Caprasimo&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap'

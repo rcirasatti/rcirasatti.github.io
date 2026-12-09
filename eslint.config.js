@@ -19,8 +19,8 @@ export default defineConfig([
     },
   },
   {
-    // Decap CMS injects `h` and `CMS` into the admin page.
+    // Decap CMS injects `h`, `createClass` and `CMS` into the admin page.
     files: ['public/admin/preview.js'],
-    languageOptions: { globals: { h: 'readonly', CMS: 'readonly' } },
+    languageOptions: { globals: { h: 'readonly', createClass: 'readonly', CMS: 'readonly' } },
   },
 ])
