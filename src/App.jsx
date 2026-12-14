@@ -21,6 +21,7 @@ import {
   skills,
   education,
   certifications,
+  inlineParts,
 } from './data/content';
 
 // Batik patches complete the last row of three in the core stack.
@@ -98,6 +99,21 @@ function ExternalLink({ href, children, className }) {
     <a className={className} href={href} target="_blank" rel="noreferrer">
       {children}
     </a>
+  );
+}
+
+// Text written for the CV, split by inlineParts: links open in a new tab, **bold** stays bold.
+function Inline({ parts }) {
+  return parts.map((part, index) =>
+    part.href ? (
+      <ExternalLink key={index} href={part.href}>
+        {part.text}
+      </ExternalLink>
+    ) : part.bold ? (
+      <strong key={index}>{part.text}</strong>
+    ) : (
+      part.text
+    ),
   );
 }
 
@@ -627,8 +643,17 @@ export default function App() {
               <ul className="plain compact">
                 {certifications.map((item) => (
                   <li key={item.name}>
-                    {item.href ? <ExternalLink href={item.href}>{item.name}</ExternalLink> : item.name}
+                    {item.href ? <ExternalLink href={item.href}>{item.name}</ExternalLink> : <Inline parts={item.parts} />}
                     {item.rest && `, ${item.rest}`}
+                    {item.points.length > 0 && (
+                      <ul className="cert-points">
+                        {item.points.map((point) => (
+                          <li key={point}>
+                            <Inline parts={inlineParts(t(point))} />
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </li>
                 ))}
               </ul>

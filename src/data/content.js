@@ -51,5 +51,23 @@ const plain = (text = '') => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replac
 export const certifications = (educationData.certifications || []).map((cert) => ({
   name: plain(cert.title),
   href: /^\[[^\]]+\]\(([^)\s]+)\)$/.exec(cert.title || '')?.[1] || null,
+  // a title holding several links, such as Oracle Academy: [A](link); [B](link), is shown with each link
+  parts: inlineParts(cert.title),
   rest: [plain(cert.issuer), cert.year].filter(Boolean).join(', '),
+  // details such as "**Data:** [Course](link), …", shown under the name; translated before parsing
+  points: cert.points || [],
 }));
+
+// Splits a line written for the CV into text, **bold** and [name](link) pieces.
+export function inlineParts(text = '') {
+  const parts = [];
+  const pattern = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  for (const match of text.matchAll(pattern)) {
+    if (match.index > last) parts.push({ text: text.slice(last, match.index) });
+    parts.push(match[1] !== undefined ? { text: match[1], bold: true } : { text: match[2], href: match[3] });
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push({ text: text.slice(last) });
+  return parts;
+}

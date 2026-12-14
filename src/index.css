@@ -1095,6 +1095,16 @@ ul.research {
   gap: 6px;
 }
 
+.cert-points {
+  display: grid;
+  gap: 4px;
+  margin: 6px 0 2px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
 /* Contact and footer */
 
 .contact h2 {
