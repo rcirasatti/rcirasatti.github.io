@@ -1095,14 +1095,25 @@ ul.research {
   gap: 6px;
 }
 
+/* The Dicoding course list: same size and colour as the list around it, links underlined only on hover. */
 .cert-points {
   display: grid;
-  gap: 4px;
-  margin: 6px 0 2px;
-  padding-left: 14px;
-  border-left: 2px solid var(--line);
-  font-size: 0.9rem;
-  color: var(--muted);
+  gap: 6px;
+  margin-top: 6px;
+  padding-left: 12px;
+}
+
+.cert-points strong {
+  font-weight: 600;
+}
+
+.cert-points a {
+  text-decoration: none;
+}
+
+.cert-points a:hover,
+.cert-points a:focus-visible {
+  text-decoration: underline;
 }
 
 /* Contact and footer */
